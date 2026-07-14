@@ -1,0 +1,385 @@
+{
+  "seed_used": 42,
+  "F19": {
+    "row_count": {
+      "naive_b_n_count": 361324,
+      "csv_module_count": 360176,
+      "pandas_count": 360176
+    },
+    "timestamp_nat_count": 0,
+    "grade_sanity": {
+      "subjects_in_grade_table_no_events": 0,
+      "subjects_with_events_no_grade": 0,
+      "graded_subjects_count": 506
+    },
+    "grade_distribution": {
+      "mean": 60.57729249011858,
+      "median": 61.19,
+      "std": 19.88569043161446,
+      "min": 0.0,
+      "max": 100.0,
+      "q25": 48.4325,
+      "q50": 61.19,
+      "q75": 75.1575
+    },
+    "event_counts": {
+      "Run.Program": 125578,
+      "Compile": 125578,
+      "Compile.Error": 109020
+    },
+    "null_parent_event_types": {
+      "Run.Program": 125578
+    },
+    "pairing_analysis": {
+      "fraction_run_program_with_compile_parent": 0.0,
+      "method_used": "Exact ParentEventID to EventID join (no fallback needed if fraction is high)",
+      "compile_children_composition": {
+        "Compile.Error": 109020
+      },
+      "are_paired_by_design": "no"
+    },
+    "score_behavior": {
+      "n_distinct_scores": 213,
+      "mean": 0.3970965552748093,
+      "median": 0.272727,
+      "std": 0.4154686781506415,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "score_trajectory": {
+      "sample_size": 1000,
+      "monotonic_non_decreasing": 753,
+      "fluctuating": 247,
+      "monotonic_proportion": 0.753
+    },
+    "student_activity": {
+      "events_per_subject": {
+        "mean": 711.8102766798419,
+        "median": 617.0,
+        "std": 430.41537337408727,
+        "min": 57.0,
+        "max": 2775.0,
+        "q25": 405.0,
+        "q75": 939.5
+      },
+      "problems_per_subject": {
+        "mean": 47.49407114624506,
+        "median": 50.0,
+        "std": 6.203557301655896,
+        "min": 9.0,
+        "max": 50.0,
+        "q25": 49.0,
+        "q75": 50.0
+      },
+      "assignments_per_subject": {
+        "mean": 4.849802371541502,
+        "median": 5.0,
+        "std": 0.5200627917860547,
+        "min": 1.0,
+        "max": 5.0,
+        "q25": 5.0,
+        "q75": 5.0
+      },
+      "active_days_per_subject": {
+        "mean": 8.82213438735178,
+        "median": 8.0,
+        "std": 3.3079538394128862,
+        "min": 1.0,
+        "max": 20.0,
+        "q25": 7.0,
+        "q75": 11.0
+      }
+    }
+  },
+  "S19": {
+    "row_count": {
+      "naive_b_n_count": 202100,
+      "csv_module_count": 201570,
+      "pandas_count": 201570
+    },
+    "timestamp_nat_count": 0,
+    "grade_sanity": {
+      "subjects_in_grade_table_no_events": 0,
+      "subjects_with_events_no_grade": 41,
+      "graded_subjects_count": 372
+    },
+    "grade_distribution": {
+      "mean": 0.6234302949061663,
+      "median": 0.67,
+      "std": 0.24417601116656376,
+      "min": 0.0,
+      "max": 0.98,
+      "q25": 0.48,
+      "q50": 0.67,
+      "q75": 0.82
+    },
+    "event_counts": {
+      "Run.Program": 69627,
+      "Compile": 69627,
+      "Compile.Error": 62316
+    },
+    "null_parent_event_types": {
+      "Run.Program": 69627
+    },
+    "pairing_analysis": {
+      "fraction_run_program_with_compile_parent": 0.0,
+      "method_used": "Exact ParentEventID to EventID join (no fallback needed if fraction is high)",
+      "compile_children_composition": {
+        "Compile.Error": 62316
+      },
+      "are_paired_by_design": "no"
+    },
+    "score_behavior": {
+      "n_distinct_scores": 205,
+      "mean": 0.4216307362431241,
+      "median": 0.307692,
+      "std": 0.42810474353014555,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "score_trajectory": {
+      "sample_size": 1000,
+      "monotonic_non_decreasing": 777,
+      "fluctuating": 223,
+      "monotonic_proportion": 0.777
+    },
+    "student_activity": {
+      "events_per_subject": {
+        "mean": 488.0629539951574,
+        "median": 403.0,
+        "std": 362.4932619500863,
+        "min": 2.0,
+        "max": 2681.0,
+        "q25": 227.0,
+        "q75": 679.0
+      },
+      "problems_per_subject": {
+        "mean": 39.17433414043583,
+        "median": 44.0,
+        "std": 13.734077094780003,
+        "min": 1.0,
+        "max": 50.0,
+        "q25": 32.0,
+        "q75": 50.0
+      },
+      "assignments_per_subject": {
+        "mean": 4.135593220338983,
+        "median": 5.0,
+        "std": 1.2737136854785238,
+        "min": 1.0,
+        "max": 5.0,
+        "q25": 4.0,
+        "q75": 5.0
+      },
+      "active_days_per_subject": {
+        "mean": 6.210653753026635,
+        "median": 6.0,
+        "std": 2.973455837928875,
+        "min": 1.0,
+        "max": 18.0,
+        "q25": 4.0,
+        "q75": 8.0
+      }
+    }
+  },
+  "Comparison": {
+    "row_count": {
+      "F19": {
+        "naive_b_n_count": 361324,
+        "csv_module_count": 360176,
+        "pandas_count": 360176
+      },
+      "S19": {
+        "naive_b_n_count": 202100,
+        "csv_module_count": 201570,
+        "pandas_count": 201570
+      }
+    },
+    "timestamp_nat_count": {
+      "F19": 0,
+      "S19": 0
+    },
+    "grade_sanity": {
+      "F19": {
+        "subjects_in_grade_table_no_events": 0,
+        "subjects_with_events_no_grade": 0,
+        "graded_subjects_count": 506
+      },
+      "S19": {
+        "subjects_in_grade_table_no_events": 0,
+        "subjects_with_events_no_grade": 41,
+        "graded_subjects_count": 372
+      }
+    },
+    "grade_distribution": {
+      "F19": {
+        "mean": 60.57729249011858,
+        "median": 61.19,
+        "std": 19.88569043161446,
+        "min": 0.0,
+        "max": 100.0,
+        "q25": 48.4325,
+        "q50": 61.19,
+        "q75": 75.1575
+      },
+      "S19": {
+        "mean": 0.6234302949061663,
+        "median": 0.67,
+        "std": 0.24417601116656376,
+        "min": 0.0,
+        "max": 0.98,
+        "q25": 0.48,
+        "q50": 0.67,
+        "q75": 0.82
+      }
+    },
+    "event_counts": {
+      "F19": {
+        "Run.Program": 125578,
+        "Compile": 125578,
+        "Compile.Error": 109020
+      },
+      "S19": {
+        "Run.Program": 69627,
+        "Compile": 69627,
+        "Compile.Error": 62316
+      }
+    },
+    "null_parent_event_types": {
+      "F19": {
+        "Run.Program": 125578
+      },
+      "S19": {
+        "Run.Program": 69627
+      }
+    },
+    "pairing_analysis": {
+      "F19": {
+        "fraction_run_program_with_compile_parent": 0.0,
+        "method_used": "Exact ParentEventID to EventID join (no fallback needed if fraction is high)",
+        "compile_children_composition": {
+          "Compile.Error": 109020
+        },
+        "are_paired_by_design": "no"
+      },
+      "S19": {
+        "fraction_run_program_with_compile_parent": 0.0,
+        "method_used": "Exact ParentEventID to EventID join (no fallback needed if fraction is high)",
+        "compile_children_composition": {
+          "Compile.Error": 62316
+        },
+        "are_paired_by_design": "no"
+      }
+    },
+    "score_behavior": {
+      "F19": {
+        "n_distinct_scores": 213,
+        "mean": 0.3970965552748093,
+        "median": 0.272727,
+        "std": 0.4154686781506415,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "S19": {
+        "n_distinct_scores": 205,
+        "mean": 0.4216307362431241,
+        "median": 0.307692,
+        "std": 0.42810474353014555,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "score_trajectory": {
+      "F19": {
+        "sample_size": 1000,
+        "monotonic_non_decreasing": 753,
+        "fluctuating": 247,
+        "monotonic_proportion": 0.753
+      },
+      "S19": {
+        "sample_size": 1000,
+        "monotonic_non_decreasing": 777,
+        "fluctuating": 223,
+        "monotonic_proportion": 0.777
+      }
+    },
+    "student_activity": {
+      "F19": {
+        "events_per_subject": {
+          "mean": 711.8102766798419,
+          "median": 617.0,
+          "std": 430.41537337408727,
+          "min": 57.0,
+          "max": 2775.0,
+          "q25": 405.0,
+          "q75": 939.5
+        },
+        "problems_per_subject": {
+          "mean": 47.49407114624506,
+          "median": 50.0,
+          "std": 6.203557301655896,
+          "min": 9.0,
+          "max": 50.0,
+          "q25": 49.0,
+          "q75": 50.0
+        },
+        "assignments_per_subject": {
+          "mean": 4.849802371541502,
+          "median": 5.0,
+          "std": 0.5200627917860547,
+          "min": 1.0,
+          "max": 5.0,
+          "q25": 5.0,
+          "q75": 5.0
+        },
+        "active_days_per_subject": {
+          "mean": 8.82213438735178,
+          "median": 8.0,
+          "std": 3.3079538394128862,
+          "min": 1.0,
+          "max": 20.0,
+          "q25": 7.0,
+          "q75": 11.0
+        }
+      },
+      "S19": {
+        "events_per_subject": {
+          "mean": 488.0629539951574,
+          "median": 403.0,
+          "std": 362.4932619500863,
+          "min": 2.0,
+          "max": 2681.0,
+          "q25": 227.0,
+          "q75": 679.0
+        },
+        "problems_per_subject": {
+          "mean": 39.17433414043583,
+          "median": 44.0,
+          "std": 13.734077094780003,
+          "min": 1.0,
+          "max": 50.0,
+          "q25": 32.0,
+          "q75": 50.0
+        },
+        "assignments_per_subject": {
+          "mean": 4.135593220338983,
+          "median": 5.0,
+          "std": 1.2737136854785238,
+          "min": 1.0,
+          "max": 5.0,
+          "q25": 4.0,
+          "q75": 5.0
+        },
+        "active_days_per_subject": {
+          "mean": 6.210653753026635,
+          "median": 6.0,
+          "std": 2.973455837928875,
+          "min": 1.0,
+          "max": 18.0,
+          "q25": 4.0,
+          "q75": 8.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "s19_post_dedup_count": 372,
+  "f19_count": 506,
+  "f19_compile_parents": {
+    "Run.Program": 125578
+  },
+  "s19_compile_parents": {
+    "Run.Program": 69627
+  },
+  "provenance": "UNCONFIRMED: DatasetMetadata.csv contains no X-Grade definition and no other in-repo file documents it. F19 is 0-100, S19 is 0-1, distributions consistent with same-measure-different-scale but unverified.",
+  "step_3_check": "X_Grade_normalized created in memory successfully without overwriting original X-Grade"
+}

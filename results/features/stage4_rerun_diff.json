@@ -1,0 +1,9 @@
+{
+  "F19": {},
+  "S19": {
+    "debug_mean_recovery_seconds": {
+      "changed_cells": 2,
+      "max_abs_delta": 0.019230769230773603
+    }
+  }
+}

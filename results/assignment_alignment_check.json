@@ -1,0 +1,59 @@
+{
+  "F19_assignments": [
+    439.0,
+    487.0,
+    492.0,
+    494.0,
+    502.0
+  ],
+  "S19_assignments": [
+    439.0,
+    487.0,
+    492.0,
+    494.0,
+    502.0
+  ],
+  "identical_assignments": true,
+  "F19_assignment_count": 5,
+  "S19_assignment_count": 5,
+  "F19_only_assignments": [],
+  "F19_only_assignment_stats": {},
+  "F19_only_problems": [],
+  "folded_events_diagnostic": {
+    "487.0": {
+      "F19_median_events_per_subject": 145.0,
+      "S19_median_events_per_subject": 113.0,
+      "F19_median_attempts_per_subject_problem": 3.0,
+      "S19_median_attempts_per_subject_problem": 3.0,
+      "inflation_flag": false
+    },
+    "492.0": {
+      "F19_median_events_per_subject": 140.0,
+      "S19_median_events_per_subject": 87.0,
+      "F19_median_attempts_per_subject_problem": 3.0,
+      "S19_median_attempts_per_subject_problem": 2.0,
+      "inflation_flag": true
+    },
+    "494.0": {
+      "F19_median_events_per_subject": 106.0,
+      "S19_median_events_per_subject": 91.0,
+      "F19_median_attempts_per_subject_problem": 3.0,
+      "S19_median_attempts_per_subject_problem": 2.0,
+      "inflation_flag": false
+    },
+    "502.0": {
+      "F19_median_events_per_subject": 71.5,
+      "S19_median_events_per_subject": 60.0,
+      "F19_median_attempts_per_subject_problem": 2.0,
+      "S19_median_attempts_per_subject_problem": 2.0,
+      "inflation_flag": false
+    },
+    "439.0": {
+      "F19_median_events_per_subject": 109.0,
+      "S19_median_events_per_subject": 90.0,
+      "F19_median_attempts_per_subject_problem": 2.0,
+      "S19_median_attempts_per_subject_problem": 2.0,
+      "inflation_flag": false
+    }
+  }
+}

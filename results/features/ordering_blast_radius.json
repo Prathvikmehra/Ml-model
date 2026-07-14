@@ -1,0 +1,16 @@
+{
+  "F19": {
+    "sequences_differ": 59,
+    "sequences_differ_pct": 0.24550599201065249,
+    "subjects_with_differ": 45,
+    "order_sorted_neg_time_steps": 0,
+    "multi_assignment_problems": []
+  },
+  "S19": {
+    "sequences_differ": 22,
+    "sequences_differ_pct": 0.1359787378700785,
+    "subjects_with_differ": 17,
+    "order_sorted_neg_time_steps": 3,
+    "multi_assignment_problems": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "description": "Descriptive error analysis of frozen Linear models evaluated via StratifiedKFold(10). No post-hoc changes allowed.",
+    "classes": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "F19": {
+    "confusion_matrix": [
+      [
+        97,
+        52,
+        20
+      ],
+      [
+        75,
+        38,
+        55
+      ],
+      [
+        14,
+        32,
+        123
+      ]
+    ],
+    "per_class_metrics": {
+      "Low": {
+        "Precision": 0.521505376344086,
+        "Recall": 0.5739644970414202
+      },
+      "Medium": {
+        "Precision": 0.3114754098360656,
+        "Recall": 0.2261904761904762
+      },
+      "High": {
+        "Precision": 0.6212121212121212,
+        "Recall": 0.727810650887574
+      }
+    },
+    "error_taxonomy": {
+      "total_errors": 248,
+      "adjacent_errors": 214,
+      "severe_errors": 34,
+      "adjacent_rate": 0.8629032258064516,
+      "severe_rate": 0.13709677419354838
+    },
+    "borderline_cases": {
+      "mean_confidence_correct": 0.5964654214565095,
+      "mean_confidence_error": 0.5232983301458652,
+      "true_class_is_2nd_choice_count": 179,
+      "true_class_is_2nd_choice_rate": 0.7217741935483871
+    },
+    "misclassified_profiles": {
+      "mean_X_Grade_correct": 62.26496124031008,
+      "mean_X_Grade_error": 58.82157258064516,
+      "never_solvers_total": 0,
+      "never_solvers_misclassified": 0,
+      "observation": "X-Grade mean is 62.26 for correct vs 58.82 for errors. Never-solvers errors: 0/0."
+    }
+  },
+  "S19": {
+    "confusion_matrix": [
+      [
+        78,
+        34,
+        12
+      ],
+      [
+        39,
+        44,
+        41
+      ],
+      [
+        23,
+        34,
+        67
+      ]
+    ],
+    "per_class_metrics": {
+      "Low": {
+        "Precision": 0.5571428571428572,
+        "Recall": 0.6290322580645161
+      },
+      "Medium": {
+        "Precision": 0.39285714285714285,
+        "Recall": 0.3548387096774194
+      },
+      "High": {
+        "Precision": 0.5583333333333333,
+        "Recall": 0.5403225806451613
+      }
+    },
+    "error_taxonomy": {
+      "total_errors": 183,
+      "adjacent_errors": 148,
+      "severe_errors": 35,
+      "adjacent_rate": 0.8087431693989071,
+      "severe_rate": 0.1912568306010929
+    },
+    "borderline_cases": {
+      "mean_confidence_correct": 0.5826767604318559,
+      "mean_confidence_error": 0.5268622325020365,
+      "true_class_is_2nd_choice_count": 112,
+      "true_class_is_2nd_choice_rate": 0.6120218579234973
+    },
+    "misclassified_profiles": {
+      "mean_X_Grade_correct": 0.5857560846560846,
+      "mean_X_Grade_error": 0.6617901639344262,
+      "never_solvers_total": 5,
+      "never_solvers_misclassified": 0,
+      "observation": "X-Grade mean is 0.59 for correct vs 0.66 for errors. Never-solvers errors: 0/5."
+    }
+  },
+  "cross_semester_consistency": {
+    "observation": "Errors are heavily adjacent in both cohorts (F19: 86.3%, S19: 80.9%). Severe errors are rare (F19: 13.7%, S19: 19.1%). Medium is consistently the hardest class to pinpoint precisely."
+  }
+}

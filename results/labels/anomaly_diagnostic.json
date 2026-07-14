@@ -1,0 +1,103 @@
+{
+  "F19": {
+    "row_count_inner_merge": 506,
+    "non_null_proxy_xgrade_pairs": 506,
+    "proxy_stats": {
+      "mean": 0.9773617953381584,
+      "std": 0.041898833810040635,
+      "min": 0.680484072972973,
+      "max": 1.0
+    },
+    "fraction_correct_stats": {
+      "mean": 0.9353062354797679,
+      "std": 0.10837463168787467,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "examples": [
+      {
+        "SubjectID": "80b79645be384d8162597a76b28062cd35ea1019db9344ebd3f549d05246afa2",
+        "proxy": 0.996,
+        "fraction_correct": 0.9666666666666667,
+        "X-Grade": 48.5
+      },
+      {
+        "SubjectID": "f2c0c481d6d6af0b83c418cd9a25d31dc1ffd303019b7cff7adf84e88f578dcf",
+        "proxy": 1.0,
+        "fraction_correct": 1.0,
+        "X-Grade": 87.15
+      },
+      {
+        "SubjectID": "c24802aafcbbb5d0d9f4ff58778800955e3c56280ac70345100d3a9a6ea2653f",
+        "proxy": 0.9516523859999999,
+        "fraction_correct": 0.9,
+        "X-Grade": 44.0
+      },
+      {
+        "SubjectID": "b83f22b6c073f282fc8e9556f47e3cb0ecb74d950973838f47c4837826ff08e0",
+        "proxy": 1.0,
+        "fraction_correct": 1.0,
+        "X-Grade": 52.03
+      },
+      {
+        "SubjectID": "fa57bd66cb6354a6d8af1e7b47b28589e586bf1303a9080652bf2cfe6b9bbab4",
+        "proxy": 0.9925,
+        "fraction_correct": 1.0,
+        "X-Grade": 48.0
+      }
+    ],
+    "pearson_r_proxy_aligned": -0.025945809538767753,
+    "pearson_r_frac_aligned": 0.017616963686958184
+  },
+  "S19": {
+    "row_count_inner_merge": 373,
+    "non_null_proxy_xgrade_pairs": 373,
+    "proxy_stats": {
+      "mean": 0.9541066907849848,
+      "std": 0.1261123437899673,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "fraction_correct_stats": {
+      "mean": 0.9231230164069248,
+      "std": 0.1499727847914936,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "examples": [
+      {
+        "SubjectID": "65be44ae7088566069cc3bef454174a7",
+        "proxy": 0.9949999999999999,
+        "fraction_correct": 1.0,
+        "X-Grade": 0.36
+      },
+      {
+        "SubjectID": "0bdf2c1f053650715e1f0c725d754b96",
+        "proxy": 0.7741065538461539,
+        "fraction_correct": 0.8,
+        "X-Grade": 0.3917
+      },
+      {
+        "SubjectID": "ad8d3a0a0f0a084a97fad357c649438c",
+        "proxy": 1.0,
+        "fraction_correct": NaN,
+        "X-Grade": 0.616
+      },
+      {
+        "SubjectID": "f4db8537e9d75da46c4efc36a2d70956",
+        "proxy": 0.9981818200000001,
+        "fraction_correct": 0.95,
+        "X-Grade": 0.431
+      },
+      {
+        "SubjectID": "d7419ae04f248e5105ac3d0700389775",
+        "proxy": 0.9291678333333334,
+        "fraction_correct": 0.7647058823529411,
+        "X-Grade": 0.7243999999999999
+      }
+    ],
+    "pearson_r_proxy_aligned": 0.127821773516761,
+    "pearson_r_frac_aligned": -0.01934396664163675
+  },
+  "verdict": "The ~0 correlation is explained by a severe ceiling effect / low variance in the performance metrics."
+}

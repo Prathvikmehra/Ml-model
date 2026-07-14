@@ -1,0 +1,9 @@
+{
+  "F19": {},
+  "S19": {
+    "debug_mean_recovery_attempts": 20.080000000000002,
+    "debug_mean_recovery_seconds": 117855.03749999999,
+    "eff_mean_attempts_to_first_success": 30.07317073170732,
+    "eff_compile_errors_per_solved": 51.0
+  }
+}

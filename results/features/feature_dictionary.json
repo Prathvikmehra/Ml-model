@@ -1,0 +1,398 @@
+{
+  "debug_total_compile_errors": {
+    "name": "debug_total_compile_errors",
+    "dimension": "Debugging",
+    "type": "raw_count",
+    "definition": "Total compile errors across all attempts",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 1.0,
+      "median": 178.0,
+      "max": 1033.0
+    },
+    "S19_stats": {
+      "min": 2.0,
+      "median": 118.5,
+      "max": 915.0
+    }
+  },
+  "debug_error_rate": {
+    "name": "debug_error_rate",
+    "dimension": "Debugging",
+    "type": "normalized_ratio",
+    "definition": "Compile errors per total attempts",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.017857142857142856,
+      "median": 0.7847490347490347,
+      "max": 3.5555555555555554
+    },
+    "S19_stats": {
+      "min": 0.03636363636363636,
+      "median": 0.79974611578856,
+      "max": 4.0
+    }
+  },
+  "debug_errored_attempt_frac": {
+    "name": "debug_errored_attempt_frac",
+    "dimension": "Debugging",
+    "type": "normalized_ratio",
+    "definition": "Fraction of attempts that resulted in a compile error",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.017857142857142856,
+      "median": 0.38433263898574266,
+      "max": 0.7717717717717718
+    },
+    "S19_stats": {
+      "min": 0.03636363636363636,
+      "median": 0.383779657035471,
+      "max": 1.0
+    }
+  },
+  "debug_mean_recovery_attempts": {
+    "name": "debug_mean_recovery_attempts",
+    "dimension": "Debugging",
+    "type": "raw_count",
+    "definition": "Mean attempts from each errored attempt to the next non-errored attempt on the same problem (each error in a streak counted separately)",
+    "F19_NaNs": 0,
+    "S19_NaNs": 4,
+    "F19_stats": {
+      "min": 1.0,
+      "median": 2.4897727272727272,
+      "max": 16.397683397683398
+    },
+    "S19_stats": {
+      "min": 1.0,
+      "median": 2.295875420875421,
+      "max": 13.386666666666667
+    }
+  },
+  "debug_mean_recovery_seconds": {
+    "name": "debug_mean_recovery_seconds",
+    "dimension": "Debugging",
+    "type": "raw_count",
+    "definition": "Mean seconds from each errored attempt to the next non-errored attempt on the same problem (each error in a streak counted separately)",
+    "F19_NaNs": 0,
+    "S19_NaNs": 4,
+    "F19_stats": {
+      "min": 14.0,
+      "median": 726.1476827094474,
+      "max": 171595.2857142857
+    },
+    "S19_stats": {
+      "min": 11.5,
+      "median": 258.6057692307693,
+      "max": 78570.025
+    }
+  },
+  "debug_max_consecutive_errors": {
+    "name": "debug_max_consecutive_errors",
+    "dimension": "Debugging",
+    "type": "raw_count",
+    "definition": "Longest streak of compile errors on a single problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 1.0,
+      "median": 10.0,
+      "max": 71.0
+    },
+    "S19_stats": {
+      "min": 1.0,
+      "median": 8.0,
+      "max": 46.0
+    }
+  },
+  "persist_total_attempts": {
+    "name": "persist_total_attempts",
+    "dimension": "Persistence",
+    "type": "raw_count",
+    "definition": "Total Run.Program attempts",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 26.0,
+      "median": 217.0,
+      "max": 907.0
+    },
+    "S19_stats": {
+      "min": 4.0,
+      "median": 158.0,
+      "max": 1116.0
+    }
+  },
+  "persist_problems_attempted": {
+    "name": "persist_problems_attempted",
+    "dimension": "Persistence",
+    "type": "raw_count",
+    "definition": "Number of distinct problems attempted",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 9.0,
+      "median": 50.0,
+      "max": 50.0
+    },
+    "S19_stats": {
+      "min": 1.0,
+      "median": 48.0,
+      "max": 50.0
+    }
+  },
+  "persist_max_attempts_one_problem": {
+    "name": "persist_max_attempts_one_problem",
+    "dimension": "Persistence",
+    "type": "raw_count",
+    "definition": "Maximum attempts on any single problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 2.0,
+      "median": 24.5,
+      "max": 177.0
+    },
+    "S19_stats": {
+      "min": 2.0,
+      "median": 17.0,
+      "max": 93.0
+    }
+  },
+  "persist_mean_attempts_per_problem": {
+    "name": "persist_mean_attempts_per_problem",
+    "dimension": "Persistence",
+    "type": "normalized_ratio",
+    "definition": "Mean attempts per problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 1.1,
+      "median": 4.618510638297872,
+      "max": 18.14
+    },
+    "S19_stats": {
+      "min": 1.1,
+      "median": 3.737648530331457,
+      "max": 22.32
+    }
+  },
+  "persist_frac_problems_attempted": {
+    "name": "persist_frac_problems_attempted",
+    "dimension": "Persistence",
+    "type": "normalized_ratio",
+    "definition": "Fraction of the 50 problems attempted",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.18,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "S19_stats": {
+      "min": 0.02,
+      "median": 0.96,
+      "max": 1.0
+    }
+  },
+  "persist_abandoned_frac": {
+    "name": "persist_abandoned_frac",
+    "dimension": "Persistence",
+    "type": "normalized_ratio",
+    "definition": "Fraction of attempted problems never solved",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.0,
+      "median": 0.02,
+      "max": 0.5555555555555556
+    },
+    "S19_stats": {
+      "min": 0.0,
+      "median": 0.025,
+      "max": 1.0
+    }
+  },
+  "eff_mean_attempts_to_first_success": {
+    "name": "eff_mean_attempts_to_first_success",
+    "dimension": "Efficiency",
+    "type": "raw_count",
+    "definition": "Mean attempts until first Score=1.0",
+    "F19_NaNs": 0,
+    "S19_NaNs": 5,
+    "F19_stats": {
+      "min": 1.0,
+      "median": 4.134102564102564,
+      "max": 17.53846153846154
+    },
+    "S19_stats": {
+      "min": 1.027027027027027,
+      "median": 3.3684210526315788,
+      "max": 20.048780487804876
+    }
+  },
+  "eff_first_attempt_success_rate": {
+    "name": "eff_first_attempt_success_rate",
+    "dimension": "Efficiency",
+    "type": "normalized_ratio",
+    "definition": "Fraction of problems solved on first attempt",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.0,
+      "median": 0.3,
+      "max": 0.94
+    },
+    "S19_stats": {
+      "min": 0.0,
+      "median": 0.34,
+      "max": 0.96
+    }
+  },
+  "eff_score_gain_per_attempt": {
+    "name": "eff_score_gain_per_attempt",
+    "dimension": "Efficiency",
+    "type": "normalized_ratio",
+    "definition": "Mean score gain per attempt within a problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.012698416666666669,
+      "median": 0.32003700212165986,
+      "max": 0.9166666666666666
+    },
+    "S19_stats": {
+      "min": 0.0,
+      "median": 0.3361525464153941,
+      "max": 0.875
+    }
+  },
+  "eff_compile_errors_per_solved": {
+    "name": "eff_compile_errors_per_solved",
+    "dimension": "Efficiency",
+    "type": "normalized_ratio",
+    "definition": "Total compile errors divided by problems solved",
+    "F19_NaNs": 0,
+    "S19_NaNs": 5,
+    "F19_stats": {
+      "min": 0.02,
+      "median": 4.0612765957446815,
+      "max": 29.677419354838708
+    },
+    "S19_stats": {
+      "min": 0.04,
+      "median": 3.106382978723404,
+      "max": 34.0
+    }
+  },
+  "eff_mean_seconds_per_attempt": {
+    "name": "eff_mean_seconds_per_attempt",
+    "dimension": "Efficiency",
+    "type": "raw_count",
+    "definition": "Mean seconds elapsed per attempt",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 14.17962962962963,
+      "median": 1264.8335133038258,
+      "max": 162148.72495894908
+    },
+    "S19_stats": {
+      "min": 19.5,
+      "median": 315.67560885295256,
+      "max": 25908.021765190148
+    }
+  },
+  "eff_mean_seconds_per_problem": {
+    "name": "eff_mean_seconds_per_problem",
+    "dimension": "Efficiency",
+    "type": "raw_count",
+    "definition": "Mean seconds elapsed per problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 3.06,
+      "median": 7291.82,
+      "max": 136849.34
+    },
+    "S19_stats": {
+      "min": 1.9230769230769231,
+      "median": 1643.09,
+      "max": 63848.38888888889
+    }
+  },
+  "prog_active_days": {
+    "name": "prog_active_days",
+    "dimension": "Progression",
+    "type": "raw_count",
+    "definition": "Number of unique calendar days with activity",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 1.0,
+      "median": 8.0,
+      "max": 20.0
+    },
+    "S19_stats": {
+      "min": 1.0,
+      "median": 6.0,
+      "max": 18.0
+    }
+  },
+  "prog_events_per_active_day": {
+    "name": "prog_events_per_active_day",
+    "dimension": "Progression",
+    "type": "normalized_ratio",
+    "definition": "Total events divided by active days",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 18.833333333333332,
+      "median": 74.61904761904762,
+      "max": 308.3333333333333
+    },
+    "S19_stats": {
+      "min": 17.0,
+      "median": 65.875,
+      "max": 310.8
+    }
+  },
+  "prog_score_monotonic_frac": {
+    "name": "prog_score_monotonic_frac",
+    "dimension": "Progression",
+    "type": "normalized_ratio",
+    "definition": "Fraction of problems with non-decreasing score",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.18,
+      "median": 0.76,
+      "max": 1.0
+    },
+    "S19_stats": {
+      "min": 0.0,
+      "median": 0.8,
+      "max": 1.0
+    }
+  },
+  "prog_mean_within_problem_improvement": {
+    "name": "prog_mean_within_problem_improvement",
+    "dimension": "Progression",
+    "type": "normalized_ratio",
+    "definition": "Mean last_score - first_score per problem",
+    "F19_NaNs": 0,
+    "S19_NaNs": 0,
+    "F19_stats": {
+      "min": 0.019047625000000002,
+      "median": 0.5565303622448979,
+      "max": 0.925075684
+    },
+    "S19_stats": {
+      "min": 0.0,
+      "median": 0.4940714580000001,
+      "max": 1.0
+    }
+  }
+}

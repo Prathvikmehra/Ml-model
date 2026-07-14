@@ -1,0 +1,182 @@
+{
+  "ServerTimezone_exists": {
+    "F19": true,
+    "S19": true
+  },
+  "F19_timezones": [
+    0
+  ],
+  "S19_timezones": [
+    "UTC",
+    "0"
+  ],
+  "precision": {
+    "F19_has_milliseconds": false,
+    "S19_has_milliseconds": false
+  },
+  "gaps": {
+    "F19": {
+      "median_gap": 0.0,
+      "p95_gap": 150.0,
+      "ratio_p95_to_median": 0.0,
+      "samples": [
+        {
+          "SubjectID": "00358c94503a8d9e6869efc6e5cdb0e1c8e9eb39b1fd4670206aa82503a575dc",
+          "ProblemID": 1,
+          "gaps": [
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00358c94503a8d9e6869efc6e5cdb0e1c8e9eb39b1fd4670206aa82503a575dc",
+          "ProblemID": 3,
+          "gaps": [
+            0.0,
+            0.0,
+            13.0,
+            0.0,
+            45.0,
+            0.0,
+            353.0,
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00358c94503a8d9e6869efc6e5cdb0e1c8e9eb39b1fd4670206aa82503a575dc",
+          "ProblemID": 5,
+          "gaps": [
+            0.0,
+            0.0,
+            22.0,
+            0.0,
+            0.0,
+            18.0,
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00358c94503a8d9e6869efc6e5cdb0e1c8e9eb39b1fd4670206aa82503a575dc",
+          "ProblemID": 12,
+          "gaps": [
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00358c94503a8d9e6869efc6e5cdb0e1c8e9eb39b1fd4670206aa82503a575dc",
+          "ProblemID": 13,
+          "gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            81.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            85.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            258.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            18.0,
+            0.0,
+            0.0,
+            13.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "S19": {
+      "median_gap": 0.0,
+      "p95_gap": 132.0,
+      "ratio_p95_to_median": 0.0,
+      "samples": [
+        {
+          "SubjectID": "00c54f9462673d4c09d2a88121860841",
+          "ProblemID": 1,
+          "gaps": [
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00c54f9462673d4c09d2a88121860841",
+          "ProblemID": 3,
+          "gaps": [
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00c54f9462673d4c09d2a88121860841",
+          "ProblemID": 5,
+          "gaps": [
+            0.0,
+            37.0,
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00c54f9462673d4c09d2a88121860841",
+          "ProblemID": 12,
+          "gaps": [
+            0.0,
+            31.0,
+            0.0
+          ]
+        },
+        {
+          "SubjectID": "00c54f9462673d4c09d2a88121860841",
+          "ProblemID": 13,
+          "gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            115.0,
+            0.0,
+            0.0,
+            231.0,
+            0.0,
+            0.0,
+            14.0,
+            0.0,
+            0.0,
+            61.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

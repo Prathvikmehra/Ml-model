@@ -1,0 +1,83 @@
+{
+  "1_Significance": {
+    "Exp_A_TrainF19_TestS19": {
+      "V1_naive_transfer": {
+        "within_CV_reference": 0.49934512095983996,
+        "cross_semester_CI_lower": 0.4391080432718481,
+        "cross_semester_CI_upper": 0.5367500831813683,
+        "reference_inside_CI": true,
+        "estimated_percentile_of_reference": 67.34696706538041,
+        "conclusion": "statistically indistinguishable from within-semester"
+      },
+      "V2_within_semester_standardized": {
+        "within_CV_reference": 0.49934512095983996,
+        "cross_semester_CI_lower": 0.4645670711499156,
+        "cross_semester_CI_upper": 0.5652338383178176,
+        "reference_inside_CI": true,
+        "estimated_percentile_of_reference": 26.592351966217244,
+        "conclusion": "statistically indistinguishable from within-semester"
+      }
+    },
+    "Exp_B_TrainS19_TestF19": {
+      "V1_naive_transfer": {
+        "within_CV_reference": 0.49160542423498,
+        "cross_semester_CI_lower": 0.48038031081887494,
+        "cross_semester_CI_upper": 0.5649686530518433,
+        "reference_inside_CI": true,
+        "estimated_percentile_of_reference": 7.428282682006477,
+        "conclusion": "statistically indistinguishable from within-semester"
+      },
+      "V2_within_semester_standardized": {
+        "within_CV_reference": 0.49160542423498,
+        "cross_semester_CI_lower": 0.45960912943476656,
+        "cross_semester_CI_upper": 0.5443268519100293,
+        "reference_inside_CI": true,
+        "estimated_percentile_of_reference": 33.02618155915934,
+        "conclusion": "statistically indistinguishable from within-semester"
+      }
+    }
+  },
+  "2_Leakage_Audit": {
+    "V2_Transductive": "The exact code path proves V2 fits the scaler on test features (X_test_raw) but NEVER touches test labels (y_test) during scaling or training. StandardScaler only standardizes continuous numeric columns based on test distribution.",
+    "V1_Naive": "V1 fits the scaler on train features ONLY (X_train_raw) and strictly applies .transform() to test features.",
+    "Code_Quote": [
+      "def process_experiment(X_train_raw, y_train, X_test_raw, y_test):",
+      "    # V1: fit scaler on train, apply to both",
+      "    scaler_v1 = StandardScaler().fit(X_train_raw)",
+      "    X_train_v1 = scaler_v1.transform(X_train_raw)",
+      "    X_test_v1 = scaler_v1.transform(X_test_raw)",
+      "    ",
+      "    # V2: fit scaler on train for train, fit scaler on test for test",
+      "    scaler_v2_tr = StandardScaler().fit(X_train_raw)",
+      "    scaler_v2_te = StandardScaler().fit(X_test_raw)",
+      "    X_train_v2 = scaler_v2_tr.transform(X_train_raw)",
+      "    X_test_v2 = scaler_v2_te.transform(X_test_raw)"
+    ]
+  },
+  "3_Train_Size_Confound": {
+    "Exp_A_TrainF19_TestS19": {
+      "cross_semester_train_N": 506,
+      "test_N": 372,
+      "comparison_reference": "S19 within-CV",
+      "reference_effective_train_N": 334,
+      "note": "Exp A models trained on 506 samples, compared to CV models trained on 334 samples. The larger training set gives the cross-semester model an asymmetric advantage."
+    },
+    "Exp_B_TrainS19_TestF19": {
+      "cross_semester_train_N": 372,
+      "test_N": 506,
+      "comparison_reference": "F19 within-CV",
+      "reference_effective_train_N": 455,
+      "note": "Exp B models trained on 372 samples, compared to CV models trained on 455 samples. The cross-semester model actually has fewer training samples."
+    }
+  },
+  "4_Chance_Baselines": {
+    "S19 (Test for Exp A)": {
+      "majority_class_macro_F1": 0.16666666666666666,
+      "stratified_random_macro_F1": 0.3053595800524935
+    },
+    "F19 (Test for Exp B)": {
+      "majority_class_macro_F1": 0.16691358024691358,
+      "stratified_random_macro_F1": 0.3120724901980137
+    }
+  }
+}

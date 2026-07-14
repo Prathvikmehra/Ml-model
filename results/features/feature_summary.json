@@ -1,0 +1,90 @@
+{
+  "debug_total_compile_errors": {
+    "F19_median": 178.0,
+    "S19_median": 118.5
+  },
+  "debug_error_rate": {
+    "F19_median": 0.7847490347490347,
+    "S19_median": 0.79974611578856
+  },
+  "debug_errored_attempt_frac": {
+    "F19_median": 0.38433263898574266,
+    "S19_median": 0.383779657035471
+  },
+  "debug_mean_recovery_attempts": {
+    "F19_median": 2.4897727272727272,
+    "S19_median": 2.295875420875421
+  },
+  "debug_mean_recovery_seconds": {
+    "F19_median": 726.1476827094474,
+    "S19_median": 258.6057692307693
+  },
+  "debug_max_consecutive_errors": {
+    "F19_median": 10.0,
+    "S19_median": 8.0
+  },
+  "persist_total_attempts": {
+    "F19_median": 217.0,
+    "S19_median": 158.0
+  },
+  "persist_problems_attempted": {
+    "F19_median": 50.0,
+    "S19_median": 48.0
+  },
+  "persist_max_attempts_one_problem": {
+    "F19_median": 24.5,
+    "S19_median": 17.0
+  },
+  "persist_mean_attempts_per_problem": {
+    "F19_median": 4.618510638297872,
+    "S19_median": 3.737648530331457
+  },
+  "persist_frac_problems_attempted": {
+    "F19_median": 1.0,
+    "S19_median": 0.96
+  },
+  "persist_abandoned_frac": {
+    "F19_median": 0.02,
+    "S19_median": 0.025
+  },
+  "eff_mean_attempts_to_first_success": {
+    "F19_median": 4.134102564102564,
+    "S19_median": 3.3684210526315788
+  },
+  "eff_first_attempt_success_rate": {
+    "F19_median": 0.3,
+    "S19_median": 0.34
+  },
+  "eff_score_gain_per_attempt": {
+    "F19_median": 0.32003700212165986,
+    "S19_median": 0.3361525464153941
+  },
+  "eff_compile_errors_per_solved": {
+    "F19_median": 4.0612765957446815,
+    "S19_median": 3.106382978723404
+  },
+  "eff_mean_seconds_per_attempt": {
+    "F19_median": 1264.8335133038258,
+    "S19_median": 315.67560885295256
+  },
+  "eff_mean_seconds_per_problem": {
+    "F19_median": 7291.82,
+    "S19_median": 1643.09
+  },
+  "prog_active_days": {
+    "F19_median": 8.0,
+    "S19_median": 6.0
+  },
+  "prog_events_per_active_day": {
+    "F19_median": 74.61904761904762,
+    "S19_median": 65.875
+  },
+  "prog_score_monotonic_frac": {
+    "F19_median": 0.76,
+    "S19_median": 0.8
+  },
+  "prog_mean_within_problem_improvement": {
+    "F19_median": 0.5565303622448979,
+    "S19_median": 0.4940714580000001
+  }
+}

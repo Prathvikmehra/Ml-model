@@ -1,0 +1,26 @@
+{
+  "S19_duplicate_subject_ids": [
+    "a64a1476544db9bd76a6d1f024a3a8c6"
+  ],
+  "S19_duplicate_rows": [
+    {
+      "SubjectID": "a64a1476544db9bd76a6d1f024a3a8c6",
+      "X-Grade": 0.7240000000000001
+    },
+    {
+      "SubjectID": "a64a1476544db9bd76a6d1f024a3a8c6",
+      "X-Grade": 0.7240000000000001
+    }
+  ],
+  "S19_conflict_type": "Rows fully identical",
+  "F19_duplicate_subject_ids": [],
+  "S19_events_for_duplicates": {
+    "a64a1476544db9bd76a6d1f024a3a8c6": 364
+  },
+  "reconciliation": {
+    "S19_total_rows_in_subject_table": 373,
+    "S19_unique_subject_ids": 372,
+    "S19_unique_subject_ids_with_grades": 372,
+    "explanation": "Stage 1/2 reported 372 graded subjects because they used distinct-ID counts (set logic). The file has 373 total rows."
+  }
+}

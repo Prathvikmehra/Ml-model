@@ -1,0 +1,72 @@
+{
+  "F19": {
+    "thresholds": {
+      "q33": 52.56999999999999,
+      "q67": 69.81333333333333
+    },
+    "class_counts": {
+      "Low": 169,
+      "High": 169,
+      "Medium": 168
+    },
+    "class_proportions": {
+      "Low": 0.3339920948616601,
+      "High": 0.3339920948616601,
+      "Medium": 0.33201581027667987
+    },
+    "exclusion_counts": {
+      "events_but_no_grade": 0,
+      "grade_but_no_events": 0
+    },
+    "effective_n": 506,
+    "normalization": "deferred_pending_provenance",
+    "compile_parent_is_run_fraction": 1.0
+  },
+  "S19": {
+    "thresholds": {
+      "q33": 0.5543,
+      "q67": 0.7706666666666666
+    },
+    "class_counts": {
+      "Low": 124,
+      "Medium": 124,
+      "High": 124
+    },
+    "class_proportions": {
+      "Low": 0.3333333333333333,
+      "Medium": 0.3333333333333333,
+      "High": 0.3333333333333333
+    },
+    "exclusion_counts": {
+      "events_but_no_grade": 41,
+      "grade_but_no_events": 0
+    },
+    "effective_n": 372,
+    "normalization": "deferred_pending_provenance",
+    "compile_parent_is_run_fraction": 1.0
+  },
+  "Comparison": {
+    "thresholds": {
+      "F19": {
+        "q33": 52.56999999999999,
+        "q67": 69.81333333333333
+      },
+      "S19": {
+        "q33": 0.5543,
+        "q67": 0.7706666666666666
+      }
+    },
+    "class_proportions": {
+      "F19": {
+        "Low": 0.3339920948616601,
+        "High": 0.3339920948616601,
+        "Medium": 0.33201581027667987
+      },
+      "S19": {
+        "Low": 0.3333333333333333,
+        "Medium": 0.3333333333333333,
+        "High": 0.3333333333333333
+      }
+    }
+  }
+}

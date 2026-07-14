@@ -1,0 +1,251 @@
+{
+  "metadata": {
+    "explainer": "shap.LinearExplainer",
+    "aggregation": "mean(|SHAP|) per class, averaged across classes, summed over dimension features.",
+    "caveat": "WARNING: Per-feature individual attributions are highly sensitive to collinearity. Stage 8b leave-one-out confirmed redundant signals across features. Grouped dimension importance is the primary robust finding."
+  },
+  "F19": {
+    "grouped_dimension_importance": {
+      "Debugging": 0.5037000727899748,
+      "Persistence": 0.5217453238354238,
+      "Efficiency": 0.9473981480382458,
+      "Progression": 0.23532181874982927
+    },
+    "grouped_ranking": [
+      "Efficiency",
+      "Persistence",
+      "Debugging",
+      "Progression"
+    ],
+    "stage8b_standalone_ranking": [
+      "Efficiency",
+      "Debugging",
+      "Progression",
+      "Persistence"
+    ],
+    "agreement_with_8b": false,
+    "per_feature_importance": {
+      "eff_first_attempt_success_rate": 0.7141160135944379,
+      "debug_errored_attempt_frac": 0.46159320287348526,
+      "persist_mean_attempts_per_problem": 0.3414503814277888,
+      "eff_score_gain_per_attempt": 0.14741726774130187,
+      "prog_score_monotonic_frac": 0.09877315712609924,
+      "persist_frac_problems_attempted": 0.0976205505790626,
+      "eff_compile_errors_per_solved": 0.08586486670250609,
+      "persist_abandoned_frac": 0.08267439182857243,
+      "prog_mean_within_problem_improvement": 0.07883537445106685,
+      "prog_events_per_active_day": 0.05771328717266317,
+      "debug_error_rate": 0.04210686991648943,
+      "solved_any": 0.0
+    }
+  },
+  "S19": {
+    "grouped_dimension_importance": {
+      "Debugging": 0.3897076528332669,
+      "Persistence": 0.6135725638161116,
+      "Efficiency": 0.6538292567925674,
+      "Progression": 0.563179957968958
+    },
+    "grouped_ranking": [
+      "Efficiency",
+      "Persistence",
+      "Progression",
+      "Debugging"
+    ],
+    "stage8b_standalone_ranking": [
+      "Progression",
+      "Efficiency",
+      "Persistence",
+      "Debugging"
+    ],
+    "agreement_with_8b": false,
+    "per_feature_importance": {
+      "eff_first_attempt_success_rate": 0.3415260344677625,
+      "eff_compile_errors_per_solved": 0.25726642159331375,
+      "persist_mean_attempts_per_problem": 0.2539632487140718,
+      "debug_errored_attempt_frac": 0.24204087988701595,
+      "prog_score_monotonic_frac": 0.2320466472877937,
+      "prog_events_per_active_day": 0.21868956007400717,
+      "persist_frac_problems_attempted": 0.18929292723352245,
+      "persist_abandoned_frac": 0.17031638786851735,
+      "debug_error_rate": 0.14766677294625094,
+      "prog_mean_within_problem_improvement": 0.11244375060715722,
+      "eff_score_gain_per_attempt": 0.055036800731491246,
+      "solved_any": 0.0180580706292256
+    }
+  },
+  "local_explanations": {
+    "F19": [
+      {
+        "SubjectID": "117a01c81c6ec62f7b6d2b97ea41f349a1f2b57f713e3065c1576abab742ea46",
+        "true_class": "Low",
+        "predicted_class": "High",
+        "is_correct": false,
+        "base_value_for_predicted_class": -0.4067687258936469,
+        "feature_contributions": {
+          "debug_error_rate": 0.061687807166279814,
+          "debug_errored_attempt_frac": 0.716649954408196,
+          "persist_mean_attempts_per_problem": -1.5715751647290082,
+          "persist_frac_problems_attempted": 0.11734491460355329,
+          "persist_abandoned_frac": -0.31902433199186314,
+          "eff_first_attempt_success_rate": 1.6617130723007807,
+          "eff_score_gain_per_attempt": 0.22272197374220382,
+          "eff_compile_errors_per_solved": 0.15478973499163684,
+          "prog_events_per_active_day": 0.16687921287528007,
+          "prog_score_monotonic_frac": 0.40519146525202393,
+          "prog_mean_within_problem_improvement": -0.21508400288311547,
+          "solved_any": 0.0
+        }
+      },
+      {
+        "SubjectID": "d948777e9b3046b61a365c5cff2d3b1ad308bfb4d2ee0854558617ca8eeac395",
+        "true_class": "Low",
+        "predicted_class": "Medium",
+        "is_correct": false,
+        "base_value_for_predicted_class": 0.26597856516020657,
+        "feature_contributions": {
+          "debug_error_rate": 0.00060946170952364,
+          "debug_errored_attempt_frac": 0.24893586738454565,
+          "persist_mean_attempts_per_problem": -0.1361348966465443,
+          "persist_frac_problems_attempted": -0.03133860806922955,
+          "persist_abandoned_frac": 0.06019194862854974,
+          "eff_first_attempt_success_rate": -0.27718295572338136,
+          "eff_score_gain_per_attempt": 0.10777878182294613,
+          "eff_compile_errors_per_solved": 0.003989213282706971,
+          "prog_events_per_active_day": -0.01848468281669627,
+          "prog_score_monotonic_frac": 0.026280739621692122,
+          "prog_mean_within_problem_improvement": 0.026356162758055714,
+          "solved_any": 0.0
+        }
+      },
+      {
+        "SubjectID": "fd928febd4e90f39aa15d8f4f70215bbc4e20e5c40d245628c6f8e73f7b4d16a",
+        "true_class": "High",
+        "predicted_class": "High",
+        "is_correct": true,
+        "base_value_for_predicted_class": -0.4067687258936469,
+        "feature_contributions": {
+          "debug_error_rate": 0.04947928211466935,
+          "debug_errored_attempt_frac": 0.42015559275999725,
+          "persist_mean_attempts_per_problem": -1.027718799722372,
+          "persist_frac_problems_attempted": 0.11734491460355329,
+          "persist_abandoned_frac": -0.31902433199186314,
+          "eff_first_attempt_success_rate": 1.556000337731929,
+          "eff_score_gain_per_attempt": 0.2674561391445525,
+          "eff_compile_errors_per_solved": 0.11805282257977577,
+          "prog_events_per_active_day": 0.09796514293435615,
+          "prog_score_monotonic_frac": 0.29508212439701165,
+          "prog_mean_within_problem_improvement": -0.11982487484782837,
+          "solved_any": 0.0
+        }
+      },
+      {
+        "SubjectID": "8b18f5693d6822beefe70802cad008f0b0232654ea218fbce90ad8d6631c3a74",
+        "true_class": "High",
+        "predicted_class": "High",
+        "is_correct": true,
+        "base_value_for_predicted_class": -0.4067687258936469,
+        "feature_contributions": {
+          "debug_error_rate": 0.11314741619341072,
+          "debug_errored_attempt_frac": 1.2991391819607174,
+          "persist_mean_attempts_per_problem": -1.1346307347236761,
+          "persist_frac_problems_attempted": 0.11734491460355329,
+          "persist_abandoned_frac": 0.11252327131745968,
+          "eff_first_attempt_success_rate": 1.4502876031630767,
+          "eff_score_gain_per_attempt": 0.44978725464751695,
+          "eff_compile_errors_per_solved": -0.095400489150044,
+          "prog_events_per_active_day": 0.027850827943662962,
+          "prog_score_monotonic_frac": 0.31710399256801414,
+          "prog_mean_within_problem_improvement": -0.11236950456657176,
+          "solved_any": 0.0
+        }
+      }
+    ],
+    "S19": [
+      {
+        "SubjectID": "4001d4deb84960a46967e0676a191708",
+        "true_class": "Low",
+        "predicted_class": "High",
+        "is_correct": false,
+        "base_value_for_predicted_class": -0.13723171953940372,
+        "feature_contributions": {
+          "debug_error_rate": 0.052101568802944094,
+          "debug_errored_attempt_frac": 0.7353826770154906,
+          "persist_mean_attempts_per_problem": -0.501804839663987,
+          "persist_frac_problems_attempted": -0.7703756786382198,
+          "persist_abandoned_frac": 0.018754364092960243,
+          "eff_first_attempt_success_rate": 1.0414470236476832,
+          "eff_score_gain_per_attempt": -0.1513348822149813,
+          "eff_compile_errors_per_solved": 0.12950033275204484,
+          "prog_events_per_active_day": -0.619129066542841,
+          "prog_score_monotonic_frac": 2.142369543280138,
+          "prog_mean_within_problem_improvement": 0.16283098977690222,
+          "solved_any": 0.0018045531639363326
+        }
+      },
+      {
+        "SubjectID": "5364de2e6064f4d8a13c960b970b9f24",
+        "true_class": "Medium",
+        "predicted_class": "High",
+        "is_correct": false,
+        "base_value_for_predicted_class": -0.13723171953940372,
+        "feature_contributions": {
+          "debug_error_rate": 0.018882723641434705,
+          "debug_errored_attempt_frac": 0.1160169987383143,
+          "persist_mean_attempts_per_problem": -0.12175274078889209,
+          "persist_frac_problems_attempted": 0.15596562819055984,
+          "persist_abandoned_frac": 2.4310520292811445e-05,
+          "eff_first_attempt_success_rate": 0.4259408105290066,
+          "eff_score_gain_per_attempt": -0.11103926017368336,
+          "eff_compile_errors_per_solved": 0.07081190404053112,
+          "prog_events_per_active_day": -0.22417723639326706,
+          "prog_score_monotonic_frac": 0.3476047857851295,
+          "prog_mean_within_problem_improvement": 0.02581703399893418,
+          "solved_any": 0.0018045531639363326
+        }
+      },
+      {
+        "SubjectID": "a3dfec8b6a89762b454f0b5e660c2e78",
+        "true_class": "High",
+        "predicted_class": "High",
+        "is_correct": true,
+        "base_value_for_predicted_class": -0.13723171953940372,
+        "feature_contributions": {
+          "debug_error_rate": 0.048471944342951455,
+          "debug_errored_attempt_frac": 0.12391059864353095,
+          "persist_mean_attempts_per_problem": 0.12929084745887715,
+          "persist_frac_problems_attempted": 0.15596562819055984,
+          "persist_abandoned_frac": -0.018705743052374622,
+          "eff_first_attempt_success_rate": 0.14186101985884822,
+          "eff_score_gain_per_attempt": -0.06403946841385508,
+          "eff_compile_errors_per_solved": 0.21069334690932695,
+          "prog_events_per_active_day": -0.25375512675689155,
+          "prog_score_monotonic_frac": 0.030881593286010308,
+          "prog_mean_within_problem_improvement": -0.0038199638691542104,
+          "solved_any": 0.0018045531639363326
+        }
+      },
+      {
+        "SubjectID": "0a7ff96e4fa7c92a13ccab013d580930",
+        "true_class": "Low",
+        "predicted_class": "Low",
+        "is_correct": true,
+        "base_value_for_predicted_class": -0.029301868988295808,
+        "feature_contributions": {
+          "debug_error_rate": 1.1955802558355055,
+          "debug_errored_attempt_frac": -0.0618305685337473,
+          "persist_mean_attempts_per_problem": -0.3709423439300861,
+          "persist_frac_problems_attempted": 0.05455860196090157,
+          "persist_abandoned_frac": -0.14168809879112945,
+          "eff_first_attempt_success_rate": 0.49211063666690197,
+          "eff_score_gain_per_attempt": -0.012955852236407654,
+          "eff_compile_errors_per_solved": -0.052432468693729896,
+          "prog_events_per_active_day": -0.18125460742680333,
+          "prog_score_monotonic_frac": 0.20785227863264236,
+          "prog_mean_within_problem_improvement": 0.14791428920594388,
+          "solved_any": -0.011689563121934914
+        }
+      }
+    ]
+  }
+}

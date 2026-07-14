@@ -1,0 +1,101 @@
+{
+  "counts": {
+    "F19": {},
+    "S19": {
+      "never_solved_any": 10,
+      "errored_but_never_recovered": 8
+    }
+  },
+  "details": [
+    {
+      "SubjectID": "61d584107d2d965b4bc26d8c9958b518",
+      "feature": "eff_mean_attempts_to_first_success",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "61d584107d2d965b4bc26d8c9958b518",
+      "feature": "eff_compile_errors_per_solved",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "8c9ffefacf5fdeb898460f35ce928ad0",
+      "feature": "debug_mean_recovery_attempts",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "8c9ffefacf5fdeb898460f35ce928ad0",
+      "feature": "debug_mean_recovery_seconds",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "8c9ffefacf5fdeb898460f35ce928ad0",
+      "feature": "eff_mean_attempts_to_first_success",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "8c9ffefacf5fdeb898460f35ce928ad0",
+      "feature": "eff_compile_errors_per_solved",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "cfcfc30e3761dbef9fa08c44799f5ae5",
+      "feature": "debug_mean_recovery_attempts",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "cfcfc30e3761dbef9fa08c44799f5ae5",
+      "feature": "debug_mean_recovery_seconds",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "cfcfc30e3761dbef9fa08c44799f5ae5",
+      "feature": "eff_mean_attempts_to_first_success",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "cfcfc30e3761dbef9fa08c44799f5ae5",
+      "feature": "eff_compile_errors_per_solved",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "f416d0fbce436dde50730df3a12bba3b",
+      "feature": "debug_mean_recovery_attempts",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "f416d0fbce436dde50730df3a12bba3b",
+      "feature": "debug_mean_recovery_seconds",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "f416d0fbce436dde50730df3a12bba3b",
+      "feature": "eff_mean_attempts_to_first_success",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "f416d0fbce436dde50730df3a12bba3b",
+      "feature": "eff_compile_errors_per_solved",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "901e70da072bc616caa6337421abe4ae",
+      "feature": "debug_mean_recovery_attempts",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "901e70da072bc616caa6337421abe4ae",
+      "feature": "debug_mean_recovery_seconds",
+      "cause": "errored_but_never_recovered"
+    },
+    {
+      "SubjectID": "901e70da072bc616caa6337421abe4ae",
+      "feature": "eff_mean_attempts_to_first_success",
+      "cause": "never_solved_any"
+    },
+    {
+      "SubjectID": "901e70da072bc616caa6337421abe4ae",
+      "feature": "eff_compile_errors_per_solved",
+      "cause": "never_solved_any"
+    }
+  ]
+}

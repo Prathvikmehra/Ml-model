@@ -1,0 +1,26 @@
+# Raw data under DataShop use agreement — do not commit
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Results that are large binary artifacts (keep metrics/json, drop big files)
+results/*.pkl
+results/shap_plots/*.png
+ 
+data/
+results_backup_final/
+Ml-model_audit/
+.venv/
+__pycache__/

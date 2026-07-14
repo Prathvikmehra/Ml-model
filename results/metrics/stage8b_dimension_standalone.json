@@ -1,0 +1,309 @@
+{
+  "F19": {
+    "reference": {
+      "full_model": {
+        "mean": 0.49160542423498,
+        "folds": [
+          0.558043758043758,
+          0.5093951093951093,
+          0.41452991452991444,
+          0.43224438860112485,
+          0.561965811965812,
+          0.3577888233060647,
+          0.46383526383526386,
+          0.5236744530960326,
+          0.5787037037037037,
+          0.5158730158730159
+        ]
+      },
+      "solved_any_only": {
+        "mean": 0.16615407809437657,
+        "folds": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.1691542288557214,
+          0.1691542288557214,
+          0.16161616161616163,
+          0.16161616161616163
+        ],
+        "note": "Quantifies the baseline signal from merely solving any problem."
+      }
+    },
+    "standalone_dimensions": {
+      "Debugging": {
+        "standalone_mean": 0.4455256926587003,
+        "standalone_std": 0.07818538702931445,
+        "standalone_folds": [
+          0.4194318542144629,
+          0.4308576869552479,
+          0.4710598043931377,
+          0.4020281493137512,
+          0.512507177720356,
+          0.37309550353028614,
+          0.2920634920634921,
+          0.5936615732880589,
+          0.475438596491228,
+          0.4851130886169818
+        ],
+        "features_used": [
+          "debug_error_rate",
+          "debug_errored_attempt_frac"
+        ],
+        "features_count": 2,
+        "raw_wilcoxon_p_vs_full": 0.130859375,
+        "leave_one_out_delta_from_stage8": 0.011244402560023226,
+        "holm_adjusted_p_vs_full": 0.31640625,
+        "significant_difference": false
+      },
+      "Persistence": {
+        "standalone_mean": 0.3750201857159036,
+        "standalone_std": 0.04052111244741278,
+        "standalone_folds": [
+          0.37457333109507024,
+          0.43718562139614764,
+          0.35555555555555557,
+          0.29743589743589743,
+          0.38523119392684607,
+          0.3340048122656818,
+          0.4261620732208968,
+          0.34688896153427046,
+          0.40067155067155064,
+          0.3924928600571196
+        ],
+        "features_used": [
+          "persist_mean_attempts_per_problem",
+          "persist_frac_problems_attempted",
+          "persist_abandoned_frac"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.001953125,
+        "leave_one_out_delta_from_stage8": 0.0076465861404373114,
+        "holm_adjusted_p_vs_full": 0.0078125,
+        "significant_difference": true
+      },
+      "Efficiency": {
+        "standalone_mean": 0.4644643738997499,
+        "standalone_std": 0.059939519560568415,
+        "standalone_folds": [
+          0.4671052631578947,
+          0.6020282186948854,
+          0.4081331533963113,
+          0.4173480840147507,
+          0.4499870365569096,
+          0.38911819887429644,
+          0.4537037037037037,
+          0.4413831290334898,
+          0.5333333333333333,
+          0.4825036182319236
+        ],
+        "features_used": [
+          "eff_first_attempt_success_rate",
+          "eff_score_gain_per_attempt",
+          "eff_compile_errors_per_solved"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.16015625,
+        "leave_one_out_delta_from_stage8": -0.006355320255211133,
+        "holm_adjusted_p_vs_full": 0.31640625,
+        "significant_difference": false
+      },
+      "Progression": {
+        "standalone_mean": 0.42445523799884677,
+        "standalone_std": 0.05468051827072577,
+        "standalone_folds": [
+          0.34385964912280703,
+          0.4103535353535353,
+          0.4483970136144049,
+          0.417336444559675,
+          0.42293718793106794,
+          0.36819819819819816,
+          0.462285443338075,
+          0.44453371592539453,
+          0.37800865800865796,
+          0.5486425339366516
+        ],
+        "features_used": [
+          "prog_events_per_active_day",
+          "prog_score_monotonic_frac",
+          "prog_mean_within_problem_improvement"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.10546875,
+        "leave_one_out_delta_from_stage8": -0.006212326588197359,
+        "holm_adjusted_p_vs_full": 0.31640625,
+        "significant_difference": false
+      }
+    },
+    "standalone_ranking": [
+      "Efficiency",
+      "Debugging",
+      "Progression",
+      "Persistence"
+    ],
+    "leave_one_out_ranking": [
+      "Debugging",
+      "Persistence",
+      "Progression",
+      "Efficiency"
+    ],
+    "rankings_agree": false
+  },
+  "S19": {
+    "reference": {
+      "full_model": {
+        "mean": 0.49934512095983996,
+        "folds": [
+          0.5833333333333334,
+          0.4498757947033809,
+          0.48232323232323243,
+          0.43492063492063493,
+          0.4786749482401656,
+          0.5469360269360269,
+          0.5066833751044277,
+          0.49506172839506174,
+          0.4276190476190476,
+          0.588023088023088
+        ]
+      },
+      "solved_any_only": {
+        "mean": 0.1872008281573499,
+        "folds": [
+          0.16,
+          0.2108843537414966,
+          0.21428571428571427,
+          0.16326530612244897,
+          0.16326530612244897,
+          0.16326530612244897,
+          0.16326530612244897,
+          0.16326530612244897,
+          0.3072463768115942,
+          0.16326530612244897
+        ],
+        "note": "Quantifies the baseline signal from merely solving any problem."
+      }
+    },
+    "standalone_dimensions": {
+      "Debugging": {
+        "standalone_mean": 0.3978543379936727,
+        "standalone_std": 0.06771465831723324,
+        "standalone_folds": [
+          0.315359477124183,
+          0.37745587745587744,
+          0.32421652421652425,
+          0.2989417989417989,
+          0.38426470588235295,
+          0.40682643427741466,
+          0.48539682539682544,
+          0.42881500426257463,
+          0.5059015059015058,
+          0.45136522647767024
+        ],
+        "features_used": [
+          "debug_error_rate",
+          "debug_errored_attempt_frac"
+        ],
+        "features_count": 2,
+        "raw_wilcoxon_p_vs_full": 0.013671875,
+        "leave_one_out_delta_from_stage8": 0.00965579816101927,
+        "holm_adjusted_p_vs_full": 0.0546875,
+        "significant_difference": false
+      },
+      "Persistence": {
+        "standalone_mean": 0.43274742609589617,
+        "standalone_std": 0.07480886224467446,
+        "standalone_folds": [
+          0.444735965350658,
+          0.35291858678955457,
+          0.32390115072627806,
+          0.349520624303233,
+          0.45966329966329966,
+          0.40372670807453415,
+          0.4877777777777778,
+          0.5850953984287318,
+          0.4862914862914863,
+          0.43384326355340846
+        ],
+        "features_used": [
+          "persist_mean_attempts_per_problem",
+          "persist_frac_problems_attempted",
+          "persist_abandoned_frac"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.048828125,
+        "leave_one_out_delta_from_stage8": 0.026340226649818877,
+        "holm_adjusted_p_vs_full": 0.09765625,
+        "significant_difference": false
+      },
+      "Efficiency": {
+        "standalone_mean": 0.4377716050965927,
+        "standalone_std": 0.08241686252768227,
+        "standalone_folds": [
+          0.5872507122507122,
+          0.5314228255404726,
+          0.38654918359219437,
+          0.4307359307359307,
+          0.3720797720797721,
+          0.4785014899957429,
+          0.4210218123261602,
+          0.47179487179487173,
+          0.2749231444883619,
+          0.4234363081617086
+        ],
+        "features_used": [
+          "eff_first_attempt_success_rate",
+          "eff_score_gain_per_attempt",
+          "eff_compile_errors_per_solved"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.02734375,
+        "leave_one_out_delta_from_stage8": 0.014604239189972685,
+        "holm_adjusted_p_vs_full": 0.08203125,
+        "significant_difference": false
+      },
+      "Progression": {
+        "standalone_mean": 0.45641654981587176,
+        "standalone_std": 0.08428031385654988,
+        "standalone_folds": [
+          0.5467658327698895,
+          0.4845141065830721,
+          0.43809523809523804,
+          0.32053511705685617,
+          0.5286935286935287,
+          0.5293871282981991,
+          0.5530864197530864,
+          0.39583042486853737,
+          0.31610364943698277,
+          0.45115405260332797
+        ],
+        "features_used": [
+          "prog_events_per_active_day",
+          "prog_score_monotonic_frac",
+          "prog_mean_within_problem_improvement"
+        ],
+        "features_count": 3,
+        "raw_wilcoxon_p_vs_full": 0.16015625,
+        "leave_one_out_delta_from_stage8": -0.007853544727870736,
+        "holm_adjusted_p_vs_full": 0.16015625,
+        "significant_difference": false
+      }
+    },
+    "standalone_ranking": [
+      "Progression",
+      "Efficiency",
+      "Persistence",
+      "Debugging"
+    ],
+    "leave_one_out_ranking": [
+      "Persistence",
+      "Efficiency",
+      "Debugging",
+      "Progression"
+    ],
+    "rankings_agree": false
+  },
+  "cross_semester_agreement_standalone": false
+}
