@@ -47,7 +47,11 @@ def analyze_shap_for_semester(df, features, dim_map, sem_name, stage8b_rank, out
     
     # LinearExplainer
     # We sample a background dataset (using the training data itself is standard for linear)
-    explainer = shap.LinearExplainer(model, X_scaled)
+    np.random.seed(SEED)
+    rng = np.random.RandomState(SEED)
+    bg_idx = rng.choice(len(X_scaled), size=min(100, len(X_scaled)), replace=False)
+    background = X_scaled[bg_idx]
+    explainer = shap.LinearExplainer(model, background)
     shap_values = explainer.shap_values(X_scaled)  # List of arrays [N x F] per class
     
     # Global Importance

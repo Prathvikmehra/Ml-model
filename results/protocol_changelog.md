@@ -82,3 +82,21 @@ The final audit found the RQ1 prediction was never logged in this changelog. Hon
 
 ### 2026-07-14 � Disclosure: V1-as-lead designation formalized post-results
 The Stage 9 pre-commitment declared both variants (V1 naive / V2 within-semester standardized) would be reported but did not designate a lead. \V1 is lead\ was formalized AFTER results were seen. Rationale is methodological, not performance-based: V1 uses no target-cohort information (most conservative claim). The designation is against-interest: V2's average macro-F1 (0.5095) marginally exceeds V1's (0.5065). The paper will present both variants with equal prominence and disclose this post-hoc formalization.
+
+### 2026-07-14 — Stage 10 SHAP Dimension Rankings
+F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
+S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+
+### 2026-07-14 — Stage 10 SHAP Dimension Rankings
+F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
+S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+
+### 2026-07-14 — Stage 10 SHAP Dimension Rankings
+F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
+S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+
+### 2026-07-14 — Stage 10 SHAP Dimension Rankings
+F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
+S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+
+### 2026-07-14 � stage10 SHAP background subsample seeded (rng 42); local explanations now deterministic; grouped rankings unchanged.
