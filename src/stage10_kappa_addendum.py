@@ -2,7 +2,8 @@ import json
 import pandas as pd
 import numpy as np
 import os
-from sklearn.metrics import cohen_kappa_score
+import shutil
+from sklearn.metrics import cohen_kappa_score, f1_score
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.preprocessing import StandardScaler, LabelEncoder
@@ -83,10 +84,6 @@ def compute_outcome_features(main_df, semester):
     return feat_df
 
 def run_kappa_addendum():
-    # Note: Because per-sample predictions were NOT originally saved in the JSONs, 
-    # we must re-generate the exact same predictions deterministically to compute Kappa.
-    # The outputs are identical to what they would have been.
-    
     strategy_b = get_strategy_b_features()
     
     f19 = pd.read_csv("data/processed/f19_features_imputed.csv")
@@ -95,6 +92,9 @@ def run_kappa_addendum():
     ###################################################################
     # 1. Update outcome_baseline.json
     ###################################################################
+    if not os.path.exists("results/metrics/outcome_baseline.pre_kappa.json"):
+        shutil.copy("results/metrics/outcome_baseline.json", "results/metrics/outcome_baseline.pre_kappa.json")
+
     with open("results/metrics/outcome_baseline.json", "r") as f:
         out_base = json.load(f)
         
@@ -120,10 +120,15 @@ def run_kappa_addendum():
             X = df[cols].values
             for m_name, model in models.items():
                 kappas = []
+                f1s = []
                 for train_idx, test_idx in cv.split(X, y):
                     model.fit(X[train_idx], y[train_idx])
                     preds = model.predict(X[test_idx])
                     kappas.append(cohen_kappa_score(y[test_idx], preds))
+                    f1s.append(f1_score(y[test_idx], preds, average='macro'))
+                
+                stored_f1_mean = out_base["results"][sem_name][tier_name][m_name]["mean"]
+                assert np.allclose(np.mean(f1s), stored_f1_mean, atol=1e-12), f"F1 mismatch in outcome_baseline {sem_name} {tier_name} {m_name}"
                 
                 # Insert kappa into existing JSON
                 out_base["results"][sem_name][tier_name][m_name]["cohen_kappa"] = {
@@ -138,6 +143,9 @@ def run_kappa_addendum():
     ###################################################################
     # 2. Update stage9_cross_semester.json
     ###################################################################
+    if not os.path.exists("results/metrics/stage9_cross_semester.pre_kappa.json"):
+        shutil.copy("results/metrics/stage9_cross_semester.json", "results/metrics/stage9_cross_semester.pre_kappa.json")
+
     with open("results/metrics/stage9_cross_semester.json", "r") as f:
         stage9 = json.load(f)
         
@@ -147,7 +155,6 @@ def run_kappa_addendum():
     X_f19_raw = f19[strategy_b].values
     X_s19_raw = s19[strategy_b].values
     
-    # We will recreate the same exact predictions and compute kappa + bootstrapped kappa
     def get_stage9_models():
         return {
             "Linear": LogisticRegression(max_iter=1000, random_state=SEED),
@@ -178,6 +185,10 @@ def run_kappa_addendum():
                 preds = model.predict(X_te)
                 
                 point_kappa = cohen_kappa_score(y_test, preds)
+                point_f1 = f1_score(y_test, preds, average='macro')
+                
+                stored_f1 = stage9[exp_key]["results"][v_name][m_name]["point_estimate"]["macro-F1"]
+                assert np.allclose(point_f1, stored_f1, atol=1e-12), f"F1 mismatch in stage9 {exp_key} {v_name} {m_name}"
                 
                 # Bootstrap kappa exactly 1000 times as in stage 9
                 np.random.seed(SEED)

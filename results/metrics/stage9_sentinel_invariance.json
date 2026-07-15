@@ -1,0 +1,54 @@
+{
+  "purpose": "Quantify deviation H3: using F19 sentinels on S19 instead of S19 sentinels",
+  "rule": "sentinel = 1.5 * F19 max (training semester)",
+  "f19_sentinels_used": {
+    "debug_mean_recovery_attempts": 24.5965250965251,
+    "debug_mean_recovery_seconds": 257392.92857142858,
+    "eff_mean_attempts_to_first_success": 26.30769230769231,
+    "eff_compile_errors_per_solved": 44.516129032258064
+  },
+  "n_rows_affected": 5,
+  "results": {
+    "V1_naive_transfer": {
+      "Linear_macro_F1": 0.488781483175946
+    },
+    "V2_within_semester_standardized": {
+      "Linear_macro_F1": 0.5160789344032507
+    }
+  },
+  "headline_reference": {
+    "V1_naive_transfer": {
+      "Linear_macro_F1": 0.488781483175946
+    },
+    "V2_within_semester_standardized": {
+      "Linear_macro_F1": 0.5160789344032507
+    }
+  },
+  "delta_macro_F1": {
+    "V1_naive_transfer": 0.0,
+    "V2_within_semester_standardized": 0.0
+  },
+  "metadata": {
+    "seed": 42,
+    "feature_list": [
+      "debug_error_rate",
+      "debug_errored_attempt_frac",
+      "persist_mean_attempts_per_problem",
+      "persist_frac_problems_attempted",
+      "persist_abandoned_frac",
+      "eff_first_attempt_success_rate",
+      "eff_score_gain_per_attempt",
+      "eff_compile_errors_per_solved",
+      "prog_events_per_active_day",
+      "prog_score_monotonic_frac",
+      "prog_mean_within_problem_improvement",
+      "solved_any"
+    ],
+    "library_versions": {
+      "sklearn": "1.9.0",
+      "numpy": "2.4.6",
+      "pandas": "3.0.3"
+    },
+    "hyperparameters": "LogisticRegression(max_iter=1000, random_state=42)"
+  }
+}

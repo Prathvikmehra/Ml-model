@@ -96,7 +96,7 @@ def get_models():
         "Conservative-RF": RandomForestClassifier(random_state=SEED, max_depth=4, n_estimators=200, min_samples_leaf=10)
     }
 
-def process_experiment(X_train_raw, y_train, X_test_raw, y_test):
+def process_experiment(X_train_raw, y_train, X_test_raw, y_test, return_preds=False):
     # V1: fit scaler on train, apply to both
     scaler_v1 = StandardScaler().fit(X_train_raw)
     X_train_v1 = scaler_v1.transform(X_train_raw)
@@ -131,6 +131,8 @@ def process_experiment(X_train_raw, y_train, X_test_raw, y_test):
                 "bootstrap": boot_res,
                 "bootstrap_flags": flags
             }
+            if return_preds:
+                exp_results[v_name][m_name]["predictions"] = preds
             
     return exp_results
 
@@ -239,8 +241,12 @@ def run_stage9():
     changelog_append += f"Exp B (Train S19, Predict F19) Linear V1 macro-F1: {b_v1_pt:.3f} | Boot: {b_v1_ci} | Gap vs F19-CV: {b_v1_gap:.3f}\n"
     changelog_append += f"Exp B (Train S19, Predict F19) Linear V2 macro-F1: {b_v2_pt:.3f} | Boot: {b_v2_ci} | Gap vs F19-CV: {b_v2_gap:.3f}\n"
     
-    with open("results/protocol_changelog.md", "a", encoding="utf-8") as f:
-        f.write(changelog_append)
+    with open("results/protocol_changelog.md", "r", encoding="utf-8") as f:
+        existing_log = f.read()
+    
+    if changelog_append not in existing_log:
+        with open("results/protocol_changelog.md", "a", encoding="utf-8") as f:
+            f.write(changelog_append)
         
 if __name__ == "__main__":
     run_stage9()

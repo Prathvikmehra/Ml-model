@@ -1,0 +1,48 @@
+{
+  "results": {
+    "F19": {
+      "RandomForest": {
+        "conservative_score": 0.47220000784809624,
+        "default_score": 0.4784020711213814,
+        "process_linear_score": 0.49160542423498,
+        "wilcoxon_pval_vs_linear": 0.193359375
+      },
+      "XGBoost": {
+        "conservative_score": 0.46483206266982097,
+        "default_score": 0.44685417755836676,
+        "process_linear_score": 0.49160542423498,
+        "wilcoxon_pval_vs_linear": 0.322265625
+      },
+      "LightGBM": {
+        "conservative_score": 0.4499514338872078,
+        "default_score": 0.4721779764199628,
+        "process_linear_score": 0.49160542423498,
+        "wilcoxon_pval_vs_linear": 0.130859375
+      }
+    },
+    "S19": {
+      "RandomForest": {
+        "conservative_score": 0.5104997938988088,
+        "default_score": 0.4447598858884466,
+        "process_linear_score": 0.49934512095983996,
+        "wilcoxon_pval_vs_linear": 0.6953125
+      },
+      "XGBoost": {
+        "conservative_score": 0.47824866399857846,
+        "default_score": 0.42266546786394843,
+        "process_linear_score": 0.49934512095983996,
+        "wilcoxon_pval_vs_linear": 0.232421875
+      },
+      "LightGBM": {
+        "conservative_score": 0.4195604527240806,
+        "default_score": 0.43279411703752163,
+        "process_linear_score": 0.49934512095983996,
+        "wilcoxon_pval_vs_linear": 0.001953125
+      }
+    }
+  },
+  "linear_still_wins": {
+    "F19": true,
+    "S19": false
+  }
+}

@@ -38,21 +38,38 @@
     }
   },
   "2_Leakage_Audit": {
-    "V2_Transductive": "The exact code path proves V2 fits the scaler on test features (X_test_raw) but NEVER touches test labels (y_test) during scaling or training. StandardScaler only standardizes continuous numeric columns based on test distribution.",
-    "V1_Naive": "V1 fits the scaler on train features ONLY (X_train_raw) and strictly applies .transform() to test features.",
-    "Code_Quote": [
-      "def process_experiment(X_train_raw, y_train, X_test_raw, y_test):",
-      "    # V1: fit scaler on train, apply to both",
-      "    scaler_v1 = StandardScaler().fit(X_train_raw)",
-      "    X_train_v1 = scaler_v1.transform(X_train_raw)",
-      "    X_test_v1 = scaler_v1.transform(X_test_raw)",
-      "    ",
-      "    # V2: fit scaler on train for train, fit scaler on test for test",
-      "    scaler_v2_tr = StandardScaler().fit(X_train_raw)",
-      "    scaler_v2_te = StandardScaler().fit(X_test_raw)",
-      "    X_train_v2 = scaler_v2_tr.transform(X_train_raw)",
-      "    X_test_v2 = scaler_v2_te.transform(X_test_raw)"
-    ]
+    "SubjectID_disjointness": {
+      "passed": true,
+      "f19_size": 506,
+      "s19_size": 372,
+      "overlap_count": 0
+    },
+    "Scaler_and_Label_Invariance": {
+      "Exp_A_TrainF19_TestS19": {
+        "V1_scaler_fit_samples": 506.0,
+        "V1_scaler_passed": true,
+        "V2_test_scaler_fit_samples": 372.0,
+        "V2_scaler_passed": true,
+        "V1_naive_transfer_shuffled_label_invariance_passed": true,
+        "V1_naive_transfer_n_compared": 372,
+        "V1_naive_transfer_pipeline": "real process_experiment",
+        "V2_within_semester_standardized_shuffled_label_invariance_passed": true,
+        "V2_within_semester_standardized_n_compared": 372,
+        "V2_within_semester_standardized_pipeline": "real process_experiment"
+      },
+      "Exp_B_TrainS19_TestF19": {
+        "V1_scaler_fit_samples": 372.0,
+        "V1_scaler_passed": true,
+        "V2_test_scaler_fit_samples": 506.0,
+        "V2_scaler_passed": true,
+        "V1_naive_transfer_shuffled_label_invariance_passed": true,
+        "V1_naive_transfer_n_compared": 506,
+        "V1_naive_transfer_pipeline": "real process_experiment",
+        "V2_within_semester_standardized_shuffled_label_invariance_passed": true,
+        "V2_within_semester_standardized_n_compared": 506,
+        "V2_within_semester_standardized_pipeline": "real process_experiment"
+      }
+    }
   },
   "3_Train_Size_Confound": {
     "Exp_A_TrainF19_TestS19": {

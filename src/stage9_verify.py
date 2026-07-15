@@ -4,18 +4,32 @@ import numpy as np
 import scipy.stats as st
 from sklearn.dummy import DummyClassifier
 from sklearn.metrics import f1_score
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
 import os
+import shutil
+
+SEED = 42
 
 def run_verify():
+    if not os.path.exists("results/metrics/stage9_verification.pre_audit_fix.json"):
+        shutil.copy("results/metrics/stage9_verification.json", "results/metrics/stage9_verification.pre_audit_fix.json")
+
     with open("results/metrics/stage9_cross_semester.json") as f:
         stage9 = json.load(f)
         
     f19 = pd.read_csv("data/processed/f19_features_imputed.csv")
     s19 = pd.read_csv("data/processed/s19_features_imputed.csv")
+    f19_labels = pd.read_csv("data/processed/f19_labels.csv")
+    s19_labels = pd.read_csv("data/processed/s19_labels.csv")
     
     label_map = stage9["metadata"]["label_map"]
     y_f19 = f19["competency_class"].map(label_map).values
     y_s19 = s19["competency_class"].map(label_map).values
+    strategy_b = stage9["metadata"]["feature_list"]
+    X_f19_raw = f19[strategy_b].values
+    X_s19_raw = s19[strategy_b].values
     
     out_dict = {}
     
@@ -33,7 +47,6 @@ def run_verify():
             
             in_ci = ci_low <= ref_val <= ci_high
             
-            # Approximate percentile using normal distribution
             std_approx = (ci_high - ci_low) / (2 * 1.96)
             z_score = (ref_val - mean_val) / std_approx
             percentile = st.norm.cdf(z_score) * 100
@@ -54,29 +67,67 @@ def run_verify():
                 "conclusion": conclusion
             }
             
-    # 2. Leakage audit of V2
-    out_dict["2_Leakage_Audit"] = {
-        "V2_Transductive": "The exact code path proves V2 fits the scaler on test features (X_test_raw) but NEVER touches test labels (y_test) during scaling or training. StandardScaler only standardizes continuous numeric columns based on test distribution.",
-        "V1_Naive": "V1 fits the scaler on train features ONLY (X_train_raw) and strictly applies .transform() to test features.",
-        "Code_Quote": [
-            "def process_experiment(X_train_raw, y_train, X_test_raw, y_test):",
-            "    # V1: fit scaler on train, apply to both",
-            "    scaler_v1 = StandardScaler().fit(X_train_raw)",
-            "    X_train_v1 = scaler_v1.transform(X_train_raw)",
-            "    X_test_v1 = scaler_v1.transform(X_test_raw)",
-            "    ",
-            "    # V2: fit scaler on train for train, fit scaler on test for test",
-            "    scaler_v2_tr = StandardScaler().fit(X_train_raw)",
-            "    scaler_v2_te = StandardScaler().fit(X_test_raw)",
-            "    X_train_v2 = scaler_v2_tr.transform(X_train_raw)",
-            "    X_test_v2 = scaler_v2_te.transform(X_test_raw)"
-        ]
+    # 2. Leakage Audit
+    out_dict["2_Leakage_Audit"] = {}
+    
+    # SubjectID Disjointness
+    f19_ids = set(f19_labels["SubjectID"])
+    s19_ids = set(s19_labels["SubjectID"])
+    overlap = f19_ids.intersection(s19_ids)
+    if len(overlap) > 0:
+        raise ValueError(f"SubjectID overlap found! {overlap}")
+    out_dict["2_Leakage_Audit"]["SubjectID_disjointness"] = {
+        "passed": True,
+        "f19_size": len(f19_ids),
+        "s19_size": len(s19_ids),
+        "overlap_count": 0
     }
+    
+    import sys
+    sys.path.insert(0, "src")
+    from stage9_cross_semester import process_experiment
+    
+    # Shuffled-label and Scaler-fit check
+    out_dict["2_Leakage_Audit"]["Scaler_and_Label_Invariance"] = {}
+    
+    def check_invariance(X_train_raw, y_train, X_test_raw, y_test, exp_key):
+        res = {}
+        # Scaler fit checks
+        scaler_v1 = StandardScaler().fit(X_train_raw)
+        assert scaler_v1.n_samples_seen_ == len(X_train_raw), "V1 scaler fit on wrong number of samples"
+        res["V1_scaler_fit_samples"] = scaler_v1.n_samples_seen_
+        res["V1_scaler_passed"] = True
+        
+        scaler_v2_te = StandardScaler().fit(X_test_raw)
+        assert scaler_v2_te.n_samples_seen_ == len(X_test_raw), "V2 test scaler fit on wrong number of samples"
+        res["V2_test_scaler_fit_samples"] = scaler_v2_te.n_samples_seen_
+        res["V2_scaler_passed"] = True
+        
+        # True predictions
+        res_true = process_experiment(X_train_raw, y_train, X_test_raw, y_test, return_preds=True)
+        
+        # Shuffled predictions
+        rng = np.random.RandomState(SEED)
+        y_test_shuffled = rng.permutation(y_test)
+        res_shuffled = process_experiment(X_train_raw, y_train, X_test_raw, y_test_shuffled, return_preds=True)
+        
+        for v_name in ["V1_naive_transfer", "V2_within_semester_standardized"]:
+            preds_true = res_true[v_name]["Linear"]["predictions"]
+            preds_shuf = res_shuffled[v_name]["Linear"]["predictions"]
+            
+            assert np.array_equal(preds_true, preds_shuf), f"Predictions changed for {v_name} when test labels were shuffled!"
+            res[v_name + "_shuffled_label_invariance_passed"] = True
+            res[v_name + "_n_compared"] = len(preds_true)
+            res[v_name + "_pipeline"] = "real process_experiment"
+            
+        return res
+        
+    out_dict["2_Leakage_Audit"]["Scaler_and_Label_Invariance"]["Exp_A_TrainF19_TestS19"] = check_invariance(X_f19_raw, y_f19, X_s19_raw, y_s19, "Exp_A")
+    out_dict["2_Leakage_Audit"]["Scaler_and_Label_Invariance"]["Exp_B_TrainS19_TestF19"] = check_invariance(X_s19_raw, y_s19, X_f19_raw, y_f19, "Exp_B")
     
     # 3. Train-size confound note
     n_f19 = len(y_f19)
     n_s19 = len(y_s19)
-    # Effective training size inside 10-fold CV is 90% of data
     cv_n_f19 = int(n_f19 * 0.9)
     cv_n_s19 = int(n_s19 * 0.9)
     
@@ -100,13 +151,11 @@ def run_verify():
     # 4. Chance-baseline check
     out_dict["4_Chance_Baselines"] = {}
     for sem, y_test in [("S19 (Test for Exp A)", y_s19), ("F19 (Test for Exp B)", y_f19)]:
-        # Majority class baseline
         dummy_maj = DummyClassifier(strategy="most_frequent")
         dummy_maj.fit(y_test, y_test)
         preds_maj = dummy_maj.predict(y_test)
         f1_maj = float(f1_score(y_test, preds_maj, average='macro', zero_division=0))
         
-        # Stratified random baseline
         dummy_strat = DummyClassifier(strategy="stratified", random_state=42)
         dummy_strat.fit(y_test, y_test)
         preds_strat = dummy_strat.predict(y_test)

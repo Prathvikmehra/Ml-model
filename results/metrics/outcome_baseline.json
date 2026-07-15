@@ -534,11 +534,41 @@
   "wilcoxon_vs_process_linear": {
     "F19": {
       "Tier1": 0.001953125,
-      "Tier2": 0.00390625
+      "Tier2": 0.00390625,
+      "holm_adjusted": {
+        "Tier1": 0.00390625,
+        "Tier2": 0.00390625
+      }
     },
     "S19": {
       "Tier1": 0.083984375,
-      "Tier2": 0.048828125
+      "Tier2": 0.048828125,
+      "holm_adjusted": {
+        "Tier1": 0.09765625,
+        "Tier2": 0.09765625
+      }
     }
+  },
+  "repro_addendum_2026-07-15": {
+    "seed": 42,
+    "library_versions": {
+      "python": "3.12.9",
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "sklearn": "1.9.0",
+      "xgboost": "3.3.0",
+      "lightgbm": "4.6.0"
+    },
+    "input_files_sha256": {
+      "data/processed/f19_features_imputed.csv": "d3aaf0da62556723024279b3161553d024a14340601dbfa20a15d6f3f21e1c6d",
+      "data/processed/s19_features_imputed.csv": "ad876a6fa63799ba0b17b9e4ee371359f8733df645279068157dd32f0c2f6b4a",
+      "data/processed/f19_labels.csv": "fa9dfcdd3ec59c19b4d03579a7ec3f8b5ad381a4f09ddce0d0e57718cf589f45",
+      "data/processed/s19_labels.csv": "67e70ec6928c6fc39a2447bc8d6f2f0db8ced0aaf07872b6b35b7a3425ac1e44"
+    },
+    "note": "added retrospectively 2026-07-15 per audit M3; original runs 2026-07-13/14"
+  },
+  "rq1_prespecified_prediction": {
+    "text": "outcome-only baseline \u2248 chance for F19, slightly above for S19 (derived from Stage 2 probe correlations r\u22480.03 F19 / r\u22480.27 S19)",
+    "provenance": "specified in written commissioning instructions before execution; added to this artifact retrospectively 2026-07-15 per audit M3 \u2014 see changelog 2026-07-14 provenance entry"
   }
 }

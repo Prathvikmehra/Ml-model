@@ -177,8 +177,12 @@ def run_shap():
         else:
             changelog_append += "DISAGREES with Stage 8b standalone power ranking.\n"
             
-    with open("results/protocol_changelog.md", "a", encoding="utf-8") as f:
-        f.write(changelog_append)
+    with open("results/protocol_changelog.md", "r", encoding="utf-8") as f:
+        existing_log = f.read()
+        
+    if changelog_append not in existing_log:
+        with open("results/protocol_changelog.md", "a", encoding="utf-8") as f:
+            f.write(changelog_append)
 
 if __name__ == "__main__":
     run_shap()

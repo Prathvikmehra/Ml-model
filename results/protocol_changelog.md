@@ -54,18 +54,7 @@ Exp A (Train F19, Predict S19) Linear V1 macro-F1: 0.489 | Boot: 0.488 (95% CI: 
 Exp A (Train F19, Predict S19) Linear V2 macro-F1: 0.516 | Boot: 0.515 (95% CI: 0.465-0.565) | Gap vs S19-CV: -0.017
 Exp B (Train S19, Predict F19) Linear V1 macro-F1: 0.524 | Boot: 0.523 (95% CI: 0.480-0.565) | Gap vs F19-CV: -0.032
 Exp B (Train S19, Predict F19) Linear V2 macro-F1: 0.503 | Boot: 0.501 (95% CI: 0.460-0.544) | Gap vs F19-CV: -0.011
-
-### 2026-07-14 — Stage 9 Cross-Semester Headline Results
-Exp A (Train F19, Predict S19) Linear V1 macro-F1: 0.489 | Boot: 0.488 (95% CI: 0.439-0.537) | Gap vs S19-CV: 0.011
-Exp A (Train F19, Predict S19) Linear V2 macro-F1: 0.516 | Boot: 0.515 (95% CI: 0.465-0.565) | Gap vs S19-CV: -0.017
-Exp B (Train S19, Predict F19) Linear V1 macro-F1: 0.524 | Boot: 0.523 (95% CI: 0.480-0.565) | Gap vs F19-CV: -0.032
-Exp B (Train S19, Predict F19) Linear V2 macro-F1: 0.503 | Boot: 0.501 (95% CI: 0.460-0.544) | Gap vs F19-CV: -0.011
-
-### 2026-07-14 â€” Stage 9 Cross-Semester Headline Results
-Exp A (Train F19, Predict S19) Linear V1 macro-F1: 0.489 | Boot: 0.488 (95% CI: 0.439-0.537) | Gap vs S19-CV: 0.011
-Exp A (Train F19, Predict S19) Linear V2 macro-F1: 0.516 | Boot: 0.515 (95% CI: 0.465-0.565) | Gap vs S19-CV: -0.017
-Exp B (Train S19, Predict F19) Linear V1 macro-F1: 0.524 | Boot: 0.523 (95% CI: 0.480-0.565) | Gap vs F19-CV: -0.032
-Exp B (Train S19, Predict F19) Linear V2 macro-F1: 0.503 | Boot: 0.501 (95% CI: 0.460-0.544) | Gap vs F19-CV: -0.011
+*(dedup note 2026-07-15: this block was appended 3 times by script re-runs with identical numbers; duplicates removed in the audit cleanup — see results/audit_2026-07-15.md)*
 
 ### 2026-07-14 — Methods note: uncertainty estimators are complementary, not paired
 The within-semester CV fold-std (variability across train/test resamples) and the Stage 9 bootstrap CI (sampling uncertainty of one fixed train-full/test-full run) estimate DIFFERENT quantities. "Cross-semester delta sits inside fold-std" is a suggestive complementary comparison, NOT a formal paired test. To be stated as such in the paper's methods; do not imply the two are directly commensurable. Cohen's kappa (chance-adjusted) added to RQ1/RQ4 comparisons as a chance-robust, reviewer-legible companion to macro-F1.
@@ -73,30 +62,18 @@ The within-semester CV fold-std (variability across train/test resamples) and th
 ### 2026-07-14 — Stage 10 SHAP Dimension Rankings
 F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
 S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+*(dedup note 2026-07-15: this block was appended 5 times by script re-runs with identical numbers; duplicates removed in the audit cleanup — see results/audit_2026-07-15.md)*
 
 ### 2026-07-14 — Stage 11 Descriptive Error Analysis
 Errors are strongly ordinal: 86.3% of F19 errors and 80.9% of S19 errors are adjacent (Low↔Medium or Medium↔High). Severe Low↔High errors are very rare (13.7% F19, 19.1% S19). Misclassifications systematically concentrate near the X-Grade tertile boundaries and the model heavily leverages the 2nd-best probability choice when wrong.
 
-### 2026-07-14 � Provenance record: RQ1 pre-specified prediction (documentation gap, closed)
-The final audit found the RQ1 prediction was never logged in this changelog. Honest record: the prediction (outcome-only baseline � chance for F19, slightly above for S19; derived from Stage 2 probe correlations r�0.03 F19 / r�0.27 S19) was specified in the written commissioning instructions for the outcome-baseline experiment BEFORE execution, and recorded in results/metrics/outcome_baseline.json alongside the results. It was not entered here at the time � a documentation omission, corrected now (2026-07-14, after results are known). The paper will phrase this as " pre-specified in the experiment protocol prior to execution,\ NOT as a timestamped changelog pre-registration.
+### 2026-07-14 — Provenance record: RQ1 pre-specified prediction (documentation gap, closed)
+The final audit found the RQ1 prediction was never logged in this changelog. Honest record: the prediction (outcome-only baseline ≈ chance for F19, slightly above for S19; derived from Stage 2 probe correlations r≈0.03 F19 / r≈0.27 S19) was specified in the written commissioning instructions for the outcome-baseline experiment BEFORE execution, and recorded in results/metrics/outcome_baseline.json alongside the results. It was not entered here at the time — a documentation omission, corrected now (2026-07-14, after results are known). The paper will phrase this as "pre-specified in the experiment protocol prior to execution," NOT as a timestamped changelog pre-registration.
 
-### 2026-07-14 � Disclosure: V1-as-lead designation formalized post-results
-The Stage 9 pre-commitment declared both variants (V1 naive / V2 within-semester standardized) would be reported but did not designate a lead. \V1 is lead\ was formalized AFTER results were seen. Rationale is methodological, not performance-based: V1 uses no target-cohort information (most conservative claim). The designation is against-interest: V2's average macro-F1 (0.5095) marginally exceeds V1's (0.5065). The paper will present both variants with equal prominence and disclose this post-hoc formalization.
+### 2026-07-14 — Disclosure: V1-as-lead designation formalized post-results
+The Stage 9 pre-commitment declared both variants (V1 naive / V2 within-semester standardized) would be reported but did not designate a lead. "V1 is lead" was formalized AFTER results were seen. Rationale is methodological, not performance-based: V1 uses no target-cohort information (most conservative claim). The designation is against-interest: V2's average macro-F1 (0.5095) marginally exceeds V1's (0.5065). The paper will present both variants with equal prominence and disclose this post-hoc formalization.
 
-### 2026-07-14 — Stage 10 SHAP Dimension Rankings
-F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
-S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
+### 2026-07-14 — stage10 SHAP background subsample seeded (rng 42); local explanations now deterministic; grouped rankings unchanged.
 
-### 2026-07-14 — Stage 10 SHAP Dimension Rankings
-F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
-S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
-
-### 2026-07-14 — Stage 10 SHAP Dimension Rankings
-F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
-S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
-
-### 2026-07-14 — Stage 10 SHAP Dimension Rankings
-F19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Debugging', 'Progression']. DISAGREES with Stage 8b standalone power ranking.
-S19 SHAP Grouped Ranking: ['Efficiency', 'Persistence', 'Progression', 'Debugging']. DISAGREES with Stage 8b standalone power ranking.
-
-### 2026-07-14 � stage10 SHAP background subsample seeded (rng 42); local explanations now deterministic; grouped rankings unchanged.
+### 2026-07-15 — Sentinel invariance check (audit H3)
+The Stage 5 log_note pre-committed that imputation statistics (like the sentinel value = 1.5 * max) should be fit on the training semester only. However, the original Exp A pipeline incorrectly consumed S19-fitted sentinels for the S19 test set, violating the strict train-only pre-commitment (Audit H3). We implemented a script to quantify the impact of this deviation by retroactively applying F19-fitted sentinels to the S19 test set. The measured deltas in macro-F1 for both V1 and V2 models were exactly 0.0 (identical macro-F1 to 16 decimal places). The headlines remain unchanged. (wording corrected 2026-07-15)
