@@ -25,7 +25,11 @@ def add_stamps():
     }
 
     # We will get library versions dynamically to be safe:
-    import numpy, pandas, sklearn, xgboost, lightgbm
+    import numpy
+    import pandas
+    import sklearn
+    import xgboost
+    import lightgbm
     stamp["library_versions"] = {
         "python": sys.version.split()[0],
         "numpy": numpy.__version__,
