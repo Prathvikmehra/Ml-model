@@ -1,0 +1,31 @@
+STAGES 1-3 DETERMINISM CHECK started Wed, Jul 15, 2026  6:33:27 PM
+
+########## RUNNING src/stage1_validate.py --f19 data/raw/F19 --s19 data/raw/S19 ##########
+Compile.Result        0.654577
+Score                 0.654577
+ParentEventID         0.345423
+dtype: float64
+  [S19] subjects in events: 413, in grade table: 372
+  [S19] WARNING: 41 subjects have events but no X-Grade (will be unusable for classification/regression labels)
+
+[Cross-semester] Checking ID alignment...
+  ProblemID overlap: 50 shared / 50 F19 / 50 S19
+  AssignmentID overlap: 5 shared / 5 F19 / 5 S19
+
+STAGE 1 PASSED. Safe to proceed to Stage 2 (EDA).
+EXIT CODE: 0
+
+########## RUNNING src/stage2_eda.py --f19 data/raw/F19 --s19 data/raw/S19 ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage3_labels.py --f19 data/raw/F19 --s19 data/raw/S19 ##########
+EXIT CODE: 0
+
+########## VERDICT: git diff after stages 1-3 re-run ##########
+--- diff stat ---
+
+--- label CSVs byte-check (must be EMPTY = identical) ---
+--- eda_summary.json byte-check (must be EMPTY = identical) ---
+--- label_summary.json byte-check (must be EMPTY = identical) ---
+
+STAGES 1-3 DETERMINISM CHECK finished Wed, Jul 15, 2026  6:33:54 PM
