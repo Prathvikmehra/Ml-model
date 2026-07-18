@@ -25,7 +25,6 @@ Ml-model_audit/
 .venv/
 __pycache__/
 
-# Throwaway determinism-verification venv and local session/handoff artifacts
+# Throwaway determinism-verification venv and local session state
 .venv_final/
 .claude/
-claude_closeout_report_2026-07-18.md
