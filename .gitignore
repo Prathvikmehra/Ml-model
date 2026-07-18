@@ -24,3 +24,8 @@ results_backup_final/
 Ml-model_audit/
 .venv/
 __pycache__/
+
+# Throwaway determinism-verification venv and local session/handoff artifacts
+.venv_final/
+.claude/
+claude_closeout_report_2026-07-18.md

@@ -1,0 +1,142 @@
+DETERMINISM RE-RUN started Sat, Jul 18, 2026 10:42:36 PM
+
+########## RUNNING src/stage4_features.py --f19 data/raw/F19 --s19 data/raw/S19 ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage5a_check.py --f19 data/raw/F19 --s19 data/raw/S19 ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage5_feature_strategy.py ##########
+Strategy A dimensions covered: ['Persistence', 'Progression', 'Debugging', 'Efficiency']
+Strategy B dimensions covered: ['Persistence', 'Progression', 'Debugging', 'Efficiency']
+EXIT CODE: 0
+
+########## RUNNING src/stage6_model_selection.py ##########
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+EXIT CODE: 0
+
+########## RUNNING src/stage6b_baselines.py ##########
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+EXIT CODE: 0
+
+########## RUNNING src/stage7_tuning.py ##########
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1429: UserWarning: Inconsistent values: penalty=l1 with l1_ratio=0.0. penalty is deprecated. Please use l1_ratio only.
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1429: UserWarning: Inconsistent values: penalty=l1 with l1_ratio=0.0. penalty is deprecated. Please use l1_ratio only.
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+EXIT CODE: 0
+
+########## RUNNING src/stage8_ablation.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage8b_dimension_standalone.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage9_cross_semester.py ##########
+MANDATORY label mapping: {'Low': 0, 'Medium': 1, 'High': 2}
+EXIT CODE: 0
+
+########## RUNNING src/stage9_verify.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage10_shap.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage10_kappa_addendum.py ##########
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+EXIT CODE: 0
+
+########## RUNNING src/stage6b_holm_addendum.py ##########
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\PRATHVIK\OneDrive\Desktop\reactjs\Ml-model\.venv_final\Lib\site-packages\sklearn\utils\validation.py:2827: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+EXIT CODE: 0
+
+########## RUNNING src/repro_stamp_addendum.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage11_error_analysis.py ##########
+EXIT CODE: 0
+
+########## RUNNING src/stage10_shap_grouping_addendum.py ##########
+----------------------------------------------------------
+Debugging    2       3     4           4         3        
+Persistence  3       1     3           2         2        
+Efficiency   3       2     2           1         1        
+Progression  3       4     1           3         4        
+SUM ranking (PRIMARY):    ['Efficiency', 'Persistence', 'Progression', 'Debugging']
+MEAN ranking (SECONDARY): ['Efficiency', 'Persistence', 'Debugging', 'Progression']
+top-by-method counts: {'Persistence': 1, 'Progression': 1, 'Efficiency': 2}
+unmapped (excluded from dims): {'solved_any': 0.0180580706292256}
+
+===== framing statement =====
+No dimension is a stable top performer across all four ranking methods (leave-one-out ablation, standalone power, SHAP-sum, SHAP-mean) in either semester (top-ranked counts: F19 {'Debugging': 1, 'Efficiency': 3}, S19 {'Persistence': 1, 'Progression': 1, 'Efficiency': 2}). Efficiency is the most consistently top-ranked dimension across the methods that converge. This instability is consistent with — not in tension with — the Stage 8/8b finding that the behavioral dimensions carry collinear, partially redundant signal: when dimensions share variance, attribution splits among them differently depending on whether a method measures marginal loss (leave-one-out), standalone sufficiency, or additive decision-weight (SHAP). The paper reports the four rankings side by side and does not declare a single most-important dimension.
+EXIT CODE: 0
+
+########## VERDICT: git diff after full re-run ##########
+ M results/metrics/model_freeze_sanity.json
+ M results/metrics/outcome_baseline.json
+ M results/metrics/stage8_ablation.json
+ M results/metrics/stage8b_dimension_standalone.json
+ M results/protocol_changelog.md
+--- diff stat ---
+ results/metrics/model_freeze_sanity.json          | 16 ++++-----
+ results/metrics/outcome_baseline.json             | 16 ++++-----
+ results/metrics/stage8_ablation.json              | 16 ++++-----
+ results/metrics/stage8b_dimension_standalone.json | 16 ++++-----
+ results/protocol_changelog.md                     | 42 +++++++++++++++++++++++
+ 5 files changed, 74 insertions(+), 32 deletions(-)
+
+DETERMINISM RE-RUN finished Sat, Jul 18, 2026 10:54:40 PM
+8, 2026 10:42:51 PM
+=== SCRIPT EXIT: 0 ===

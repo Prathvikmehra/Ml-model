@@ -1,0 +1,41 @@
+DATA ACQUISITION — ProgSnap2 CodeWorkout CS1 (F19 + S19)
+=========================================================
+
+The raw ProgSnap2 event data used by this pipeline is distributed under a
+PSLC DataShop Data Use Agreement and is NOT included in this archive. To
+reproduce the study end-to-end from raw data:
+
+1. Create a DataShop account:
+   https://pslcdatashop.web.cmu.edu/login?Submit=Log+in
+
+2. Request / download the CodeWorkout CS1 dataset (Java), datasetId=3458:
+   https://pslcdatashop.web.cmu.edu/Files?datasetId=3458
+
+3. You need both semester cohorts:
+   - Fall 2019   (F19, N=506)
+   - Spring 2019 (S19, N=372)
+
+4. For each cohort, obtain the ProgSnap2 standard files:
+   - MainTable.csv        (the event table: Run.Program / Compile / Compile.Error)
+   - DatasetMetadata.csv
+   - CodeStates/          (CodeStates.csv — submitted code snapshots)
+   - LinkTables/          (Subject link table with the X-Grade outcome column)
+
+5. Place them under, matching the layout in data/raw/F19/.structure:
+   data/raw/F19/
+   data/raw/S19/
+
+6. Run the pipeline from Stage 1 (see README.md / PROTOCOL.md):
+   pip install -r requirements-lock.txt
+   python src/stage1_validate.py --f19 data/raw/F19 --s19 data/raw/S19
+   ... then Stages 2–11 + addenda (see determinism_rerun.sh /
+   determinism_stages123.sh for the exact ordered invocation).
+
+Notes
+-----
+- Subject identifiers in any de-identified processed feature/label tables
+  that may accompany this archive are SHA-256 hashes of the original
+  ProgSnap2 SubjectIDs; the raw identifiers are never stored or shipped.
+- seed = 42 throughout; pinned dependency versions in requirements-lock.txt.
+- The determinism evidence logs (determinism_*_output.log) demonstrate
+  byte-identical regeneration of every reported metric from the raw data.
